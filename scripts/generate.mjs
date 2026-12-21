@@ -55,6 +55,9 @@ const USER_AGENT = 'aube-primer-packages (https://github.com/jdx/aube-primer-pac
 const MAX_ATTEMPTS = 8
 const MIN_RETRY_MS = 5_000
 const MAX_BACKOFF_MS = 120_000
+// A longer Retry-After would stall the job (and overflow setTimeout past
+// ~24.8 days), so give up with a clear error instead of waiting.
+const MAX_RETRY_AFTER_MS = 10 * 60_000
 
 if (!Number.isInteger(top) || top < 1) {
   throw new Error('TOP_N must be a positive integer')
@@ -218,6 +221,9 @@ async function fetchText(url) {
     }
     if (attempt === MAX_ATTEMPTS) break
     const wait = retryDelay(res.headers.get('retry-after'), attempt)
+    if (wait > MAX_RETRY_AFTER_MS) {
+      throw new Error(`${url}: HTTP ${res.status}; server asked to wait ${Math.round(wait / 1000)}s, longer than ${MAX_RETRY_AFTER_MS / 1000}s`)
+    }
     console.error(`${url}: HTTP ${res.status}; retrying in ${Math.round(wait / 1000)}s`)
     await sleep(wait)
   }
