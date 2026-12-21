@@ -52,6 +52,9 @@ SKIP_MINER=1 npm run generate
 
 # Override defaults:
 TOP_N=2000 POPULAR_TOP_N=100000 MIN_STACKS=5 npm run generate
+
+# Fetch fewer ecosyste.ms pages at once if it answers with HTTP 429:
+POPULAR_CONCURRENCY=1 npm run generate
 ```
 
 Add a stack in `data/seeds.json` when a major framework lands or an

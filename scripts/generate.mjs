@@ -16,6 +16,7 @@
 //   POPULAR_TOP_N=100000             typo/squat reference corpus size
 //   PACKAGES_URL=<url>               popularity source (defaults to npm-rank)
 //   POPULAR_URL=<url>                broad popularity source (defaults to ecosyste.ms)
+//   POPULAR_CONCURRENCY=2            broad popularity pages fetched at once
 //   MIN_STACKS=5                     transitive score threshold
 //   SKIP_MINER=1                     skip mining, use existing transitives.json
 //   TRANSITIVES_PATH=<path>          override transitives source (default: data/transitives.json)
@@ -36,6 +37,9 @@ const sourceUrl = process.env.PACKAGES_URL ?? 'https://tristan-f-r.github.io/npm
 const popularUrl =
   process.env.POPULAR_URL ??
   'https://packages.ecosyste.ms/api/v1/registries/npmjs.org/package_names'
+// ecosyste.ms answers with HTTP 429 when too many pages are requested at
+// once, so keep the number of pages in flight small.
+const popularConcurrency = Number(process.env.POPULAR_CONCURRENCY ?? 2)
 const minStacks = Number(process.env.MIN_STACKS ?? 5)
 const transitivesPath = resolve(process.env.TRANSITIVES_PATH ?? `${ROOT}/data/transitives.json`)
 // Cap supplement at 10% of TOP_N so a pathologically low MIN_STACKS (or a
@@ -45,11 +49,21 @@ const transitivesPath = resolve(process.env.TRANSITIVES_PATH ?? `${ROOT}/data/tr
 const supplementMaxRatio = Number(process.env.SUPPLEMENT_MAX_RATIO ?? 0.10)
 const outDir = `${ROOT}/data`
 
+// Retry policy for ecosyste.ms and the npm-rank page. 429 and 5xx responses
+// wait for Retry-After when the server sends one, else back off exponentially.
+const USER_AGENT = 'aube-primer-packages (https://github.com/jdx/aube-primer-packages)'
+const MAX_ATTEMPTS = 8
+const MIN_RETRY_MS = 5_000
+const MAX_BACKOFF_MS = 120_000
+
 if (!Number.isInteger(top) || top < 1) {
   throw new Error('TOP_N must be a positive integer')
 }
 if (!Number.isInteger(popularTop) || popularTop < 1) {
   throw new Error('POPULAR_TOP_N must be a positive integer')
+}
+if (!Number.isInteger(popularConcurrency) || popularConcurrency < 1) {
+  throw new Error('POPULAR_CONCURRENCY must be a positive integer')
 }
 if (!Number.isInteger(minStacks) || minStacks < 1) {
   throw new Error('MIN_STACKS must be a positive integer')
@@ -124,7 +138,7 @@ async function fetchPopularNames(url, count) {
 
   while (names.length < count && nextPage <= maxPages) {
     const batch = []
-    const lastPage = Math.min(nextPage + 9, maxPages)
+    const lastPage = Math.min(nextPage + popularConcurrency - 1, maxPages)
     for (let page = nextPage; page <= lastPage; page++) {
       const endpoint = new URL(url)
       endpoint.searchParams.set('per_page', String(perPage))
@@ -193,21 +207,37 @@ function runScript(script) {
 }
 
 async function fetchText(url) {
-  for (let attempt = 1; attempt <= 6; attempt++) {
-    const res = await fetch(url, { signal: AbortSignal.timeout(30000) })
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    const res = await fetch(url, {
+      headers: { 'user-agent': USER_AGENT },
+      signal: AbortSignal.timeout(30000),
+    })
     if (res.ok) return res.text()
     if (res.status !== 429 && res.status < 500) {
       throw new Error(`${url}: HTTP ${res.status}`)
     }
-    const retryAfter = Number(res.headers.get('retry-after'))
-    const delay = Number.isFinite(retryAfter) && retryAfter > 0
-      ? retryAfter * 1000
-      : Math.min(30000, 1000 * 2 ** (attempt - 1))
-    const wait = Math.max(5000, delay)
+    if (attempt === MAX_ATTEMPTS) break
+    const wait = retryDelay(res.headers.get('retry-after'), attempt)
     console.error(`${url}: HTTP ${res.status}; retrying in ${Math.round(wait / 1000)}s`)
     await sleep(wait)
   }
   throw new Error(`${url}: retry limit exceeded`)
+}
+
+// Wait as long as the server asks (Retry-After in seconds or as an HTTP
+// date). Without one, back off exponentially with jitter so pages that were
+// throttled together don't all retry at the same moment.
+function retryDelay(retryAfter, attempt) {
+  const seconds = Number(retryAfter)
+  if (retryAfter && Number.isFinite(seconds) && seconds > 0) {
+    return Math.max(MIN_RETRY_MS, seconds * 1000)
+  }
+  const date = retryAfter ? Date.parse(retryAfter) : NaN
+  if (Number.isFinite(date)) {
+    return Math.max(MIN_RETRY_MS, date - Date.now())
+  }
+  const backoff = Math.min(MAX_BACKOFF_MS, MIN_RETRY_MS * 2 ** (attempt - 1))
+  return backoff + Math.floor(Math.random() * MIN_RETRY_MS)
 }
 
 function sleep(ms) {
