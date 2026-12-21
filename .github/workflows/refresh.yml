@@ -15,7 +15,9 @@ jobs:
     # (33 stacks at concurrency=4 takes ~3-5 min on hosted runners), then
     # downloads + parses the npm-rank popularity HTML. Add headroom for
     # cold npm-registry caches.
-    timeout-minutes: 30
+    # Two pages at a time plus Retry-After waits can take a while when
+    # ecosyste.ms throttles us; give the refresh room to finish.
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
