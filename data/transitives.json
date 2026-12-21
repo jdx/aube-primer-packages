@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T05:07:00.235Z",
+  "generated_at": "2026-12-21T20:26:03.328Z",
   "source": {
     "seeds_file": "data/seeds.json",
     "stack_count": 33,
@@ -9,6 +9,36 @@
   "packages": [
     {
       "name": "@typescript/typescript-aix-ppc64",
+      "score": 24,
+      "stacks": [
+        "astro-react",
+        "biome",
+        "cypress",
+        "drizzle-postgres",
+        "esbuild-bundler",
+        "express-api",
+        "fastify-api",
+        "jest-ts",
+        "monorepo-tooling",
+        "nest-api",
+        "next-react-ts",
+        "nuxt-ts",
+        "parcel",
+        "playwright",
+        "prisma-app",
+        "remix",
+        "rollup-ts",
+        "sveltekit-ts",
+        "ts-eslint",
+        "vite-react-ts",
+        "vite-solid-ts",
+        "vite-svelte-ts",
+        "vite-vue-ts",
+        "vitest-ts"
+      ]
+    },
+    {
+      "name": "@typescript/typescript-android-arm64",
       "score": 24,
       "stacks": [
         "astro-react",
@@ -663,7 +693,7 @@
     },
     {
       "name": "@jridgewell/sourcemap-codec",
-      "score": 17,
+      "score": 16,
       "stacks": [
         "astro-react",
         "express-api",
@@ -673,7 +703,6 @@
         "mui-app",
         "next-react-ts",
         "nuxt-ts",
-        "prisma-app",
         "remix",
         "rollup-ts",
         "sveltekit-ts",
@@ -707,27 +736,6 @@
       ]
     },
     {
-      "name": "fdir",
-      "score": 15,
-      "stacks": [
-        "astro-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "next-react-ts",
-        "nuxt-ts",
-        "prisma-app",
-        "rollup-ts",
-        "sveltekit-ts",
-        "ts-eslint",
-        "vite-react-ts",
-        "vite-solid-ts",
-        "vite-svelte-ts",
-        "vite-vue-ts",
-        "vitest-ts",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "debug",
       "score": 14,
       "stacks": [
@@ -745,6 +753,26 @@
         "ts-eslint",
         "vite-solid-ts",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "fdir",
+      "score": 14,
+      "stacks": [
+        "astro-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "next-react-ts",
+        "nuxt-ts",
+        "prisma-app",
+        "rollup-ts",
+        "sveltekit-ts",
+        "ts-eslint",
+        "vite-react-ts",
+        "vite-solid-ts",
+        "vite-svelte-ts",
+        "vite-vue-ts",
+        "vitest-ts"
       ]
     },
     {
@@ -845,25 +873,6 @@
       ]
     },
     {
-      "name": "escalade",
-      "score": 13,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "next-react-ts",
-        "node-cli",
-        "nuxt-ts",
-        "parcel",
-        "prisma-app",
-        "remix",
-        "tailwind-react",
-        "vite-solid-ts",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "semver",
       "score": 13,
       "stacks": [
@@ -879,25 +888,6 @@
         "remix",
         "ts-eslint",
         "vite-solid-ts",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "tinyglobby",
-      "score": 13,
-      "stacks": [
-        "astro-react",
-        "monorepo-tooling",
-        "next-react-ts",
-        "nuxt-ts",
-        "prisma-app",
-        "sveltekit-ts",
-        "ts-eslint",
-        "vite-react-ts",
-        "vite-solid-ts",
-        "vite-svelte-ts",
-        "vite-vue-ts",
-        "vitest-ts",
         "webpack-react"
       ]
     },
@@ -992,6 +982,24 @@
       ]
     },
     {
+      "name": "escalade",
+      "score": 12,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "next-react-ts",
+        "node-cli",
+        "nuxt-ts",
+        "parcel",
+        "remix",
+        "tailwind-react",
+        "vite-solid-ts",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "nanoid",
       "score": 12,
       "stacks": [
@@ -1082,6 +1090,24 @@
       ]
     },
     {
+      "name": "tinyglobby",
+      "score": 12,
+      "stacks": [
+        "astro-react",
+        "monorepo-tooling",
+        "next-react-ts",
+        "nuxt-ts",
+        "prisma-app",
+        "sveltekit-ts",
+        "ts-eslint",
+        "vite-react-ts",
+        "vite-solid-ts",
+        "vite-svelte-ts",
+        "vite-vue-ts",
+        "vitest-ts"
+      ]
+    },
+    {
       "name": "acorn",
       "score": 11,
       "stacks": [
@@ -1096,23 +1122,6 @@
         "ts-eslint",
         "vite-svelte-ts",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "fsevents",
-      "score": 11,
-      "stacks": [
-        "astro-react",
-        "drizzle-postgres",
-        "gatsby-react",
-        "nuxt-ts",
-        "remix",
-        "rollup-ts",
-        "sveltekit-ts",
-        "vite-react-ts",
-        "vite-solid-ts",
-        "vite-svelte-ts",
-        "vite-vue-ts"
       ]
     },
     {
@@ -1164,22 +1173,6 @@
       ]
     },
     {
-      "name": "emoji-regex",
-      "score": 10,
-      "stacks": [
-        "astro-react",
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "next-react-ts",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
-      ]
-    },
-    {
       "name": "es-errors",
       "score": 10,
       "stacks": [
@@ -1193,6 +1186,22 @@
         "remix",
         "rollup-ts",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "fsevents",
+      "score": 10,
+      "stacks": [
+        "astro-react",
+        "drizzle-postgres",
+        "gatsby-react",
+        "nuxt-ts",
+        "remix",
+        "sveltekit-ts",
+        "vite-react-ts",
+        "vite-solid-ts",
+        "vite-svelte-ts",
+        "vite-vue-ts"
       ]
     },
     {
@@ -1241,38 +1250,6 @@
         "vite-solid-ts",
         "vitest-ts",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "lru-cache",
-      "score": 10,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "next-react-ts",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app",
-        "remix",
-        "vite-solid-ts"
-      ]
-    },
-    {
-      "name": "path-key",
-      "score": 10,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "next-react-ts",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app",
-        "remix",
-        "ts-eslint"
       ]
     },
     {
@@ -1412,21 +1389,6 @@
       ]
     },
     {
-      "name": "csstype",
-      "score": 9,
-      "stacks": [
-        "antd-app",
-        "gatsby-react",
-        "mui-app",
-        "next-react-ts",
-        "nuxt-ts",
-        "remix",
-        "vite-react-ts",
-        "vite-solid-ts",
-        "vite-vue-ts"
-      ]
-    },
-    {
       "name": "electron-to-chromium",
       "score": 9,
       "stacks": [
@@ -1439,6 +1401,21 @@
         "tailwind-react",
         "vite-solid-ts",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "emoji-regex",
+      "score": 9,
+      "stacks": [
+        "astro-react",
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "next-react-ts",
+        "node-cli",
+        "nuxt-ts",
+        "remix"
       ]
     },
     {
@@ -1457,10 +1434,10 @@
       ]
     },
     {
-      "name": "isexe",
+      "name": "lru-cache",
       "score": 9,
       "stacks": [
-        "cypress",
+        "astro-react",
         "gatsby-react",
         "jest-ts",
         "monorepo-tooling",
@@ -1468,7 +1445,7 @@
         "nuxt-ts",
         "prisma-app",
         "remix",
-        "ts-eslint"
+        "vite-solid-ts"
       ]
     },
     {
@@ -1502,6 +1479,21 @@
       ]
     },
     {
+      "name": "path-key",
+      "score": 9,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "next-react-ts",
+        "node-cli",
+        "prisma-app",
+        "remix",
+        "ts-eslint"
+      ]
+    },
+    {
       "name": "string-width",
       "score": 9,
       "stacks": [
@@ -1514,21 +1506,6 @@
         "nuxt-ts",
         "prisma-app",
         "remix"
-      ]
-    },
-    {
-      "name": "tslib",
-      "score": 9,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "monorepo-tooling",
-        "nest-api",
-        "next-react-ts",
-        "parcel",
-        "prisma-app",
-        "rollup-ts",
-        "webpack-react"
       ]
     },
     {
@@ -1559,21 +1536,6 @@
         "tailwind-react",
         "vite-solid-ts",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "which",
-      "score": 9,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "next-react-ts",
-        "nuxt-ts",
-        "prisma-app",
-        "remix",
-        "ts-eslint"
       ]
     },
     {
@@ -1914,31 +1876,17 @@
       ]
     },
     {
-      "name": "chokidar",
+      "name": "csstype",
       "score": 8,
       "stacks": [
-        "astro-react",
+        "antd-app",
         "gatsby-react",
-        "nuxt-ts",
-        "prisma-app",
-        "remix",
-        "sveltekit-ts",
-        "vite-svelte-ts",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "cross-spawn",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
+        "mui-app",
         "next-react-ts",
         "nuxt-ts",
-        "prisma-app",
         "remix",
-        "ts-eslint"
+        "vite-react-ts",
+        "vite-vue-ts"
       ]
     },
     {
@@ -1951,48 +1899,6 @@
         "nest-api",
         "nuxt-ts",
         "parcel",
-        "prisma-app",
-        "remix"
-      ]
-    },
-    {
-      "name": "execa",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
-      ]
-    },
-    {
-      "name": "get-stream",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
-      ]
-    },
-    {
-      "name": "human-signals",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
         "prisma-app",
         "remix"
       ]
@@ -2037,6 +1943,20 @@
         "nuxt-ts",
         "prisma-app",
         "remix"
+      ]
+    },
+    {
+      "name": "isexe",
+      "score": 8,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "next-react-ts",
+        "prisma-app",
+        "remix",
+        "ts-eslint"
       ]
     },
     {
@@ -2236,34 +2156,6 @@
       ]
     },
     {
-      "name": "magic-string",
-      "score": 8,
-      "stacks": [
-        "astro-react",
-        "nuxt-ts",
-        "prisma-app",
-        "rollup-ts",
-        "sveltekit-ts",
-        "vite-svelte-ts",
-        "vite-vue-ts",
-        "vitest-ts"
-      ]
-    },
-    {
-      "name": "npm-run-path",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
-      ]
-    },
-    {
       "name": "p-limit",
       "score": 8,
       "stacks": [
@@ -2274,20 +2166,6 @@
         "next-react-ts",
         "remix",
         "ts-eslint",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "readdirp",
-      "score": 8,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "nuxt-ts",
-        "prisma-app",
-        "remix",
-        "sveltekit-ts",
-        "vite-svelte-ts",
         "webpack-react"
       ]
     },
@@ -2328,51 +2206,9 @@
         "gatsby-react",
         "monorepo-tooling",
         "nest-api",
-        "node-cli",
+        "prisma-app",
         "remix",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "shebang-command",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "next-react-ts",
-        "nuxt-ts",
-        "prisma-app",
-        "remix",
-        "ts-eslint"
-      ]
-    },
-    {
-      "name": "shebang-regex",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "next-react-ts",
-        "nuxt-ts",
-        "prisma-app",
-        "remix",
-        "ts-eslint"
-      ]
-    },
-    {
-      "name": "signal-exit",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
       ]
     },
     {
@@ -2387,20 +2223,6 @@
         "nuxt-ts",
         "remix",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "strip-final-newline",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
       ]
     },
     {
@@ -2429,6 +2251,20 @@
         "vite-solid-ts",
         "vite-svelte-ts",
         "vite-vue-ts"
+      ]
+    },
+    {
+      "name": "which",
+      "score": 8,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "next-react-ts",
+        "prisma-app",
+        "remix",
+        "ts-eslint"
       ]
     },
     {
@@ -2498,6 +2334,32 @@
       ]
     },
     {
+      "name": "@rolldown/binding-wasm32-wasi",
+      "score": 7,
+      "stacks": [
+        "astro-react",
+        "nuxt-ts",
+        "sveltekit-ts",
+        "vite-react-ts",
+        "vite-solid-ts",
+        "vite-svelte-ts",
+        "vite-vue-ts"
+      ]
+    },
+    {
+      "name": "ajv",
+      "score": 7,
+      "stacks": [
+        "astro-react",
+        "fastify-api",
+        "gatsby-react",
+        "next-react-ts",
+        "prisma-app",
+        "ts-eslint",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "call-bind-apply-helpers",
       "score": 7,
       "stacks": [
@@ -2537,42 +2399,16 @@
       ]
     },
     {
-      "name": "cliui",
+      "name": "chokidar",
       "score": 7,
       "stacks": [
         "astro-react",
         "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
         "nuxt-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "color-convert",
-      "score": 7,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "parcel",
-        "remix"
-      ]
-    },
-    {
-      "name": "color-name",
-      "score": 7,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "parcel",
-        "remix"
+        "prisma-app",
+        "remix",
+        "sveltekit-ts",
+        "vite-svelte-ts"
       ]
     },
     {
@@ -2589,19 +2425,6 @@
       ]
     },
     {
-      "name": "content-type",
-      "score": 7,
-      "stacks": [
-        "express-api",
-        "gatsby-react",
-        "monorepo-tooling",
-        "nest-api",
-        "prisma-app",
-        "remix",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "convert-source-map",
       "score": 7,
       "stacks": [
@@ -2612,6 +2435,19 @@
         "nuxt-ts",
         "remix",
         "vite-solid-ts"
+      ]
+    },
+    {
+      "name": "cross-spawn",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "next-react-ts",
+        "prisma-app",
+        "remix",
+        "ts-eslint"
       ]
     },
     {
@@ -2637,19 +2473,6 @@
         "nest-api",
         "next-react-ts",
         "remix",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "es-module-lexer",
-      "score": 7,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "jest-ts",
-        "nuxt-ts",
-        "remix",
-        "vitest-ts",
         "webpack-react"
       ]
     },
@@ -2680,6 +2503,32 @@
       ]
     },
     {
+      "name": "execa",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "prisma-app",
+        "remix"
+      ]
+    },
+    {
+      "name": "fast-deep-equal",
+      "score": 7,
+      "stacks": [
+        "astro-react",
+        "fastify-api",
+        "gatsby-react",
+        "next-react-ts",
+        "prisma-app",
+        "ts-eslint",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "find-up",
       "score": 7,
       "stacks": [
@@ -2690,19 +2539,6 @@
         "remix",
         "ts-eslint",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "get-caller-file",
-      "score": 7,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app"
       ]
     },
     {
@@ -2729,6 +2565,19 @@
         "next-react-ts",
         "remix",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "get-stream",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "prisma-app",
+        "remix"
       ]
     },
     {
@@ -2784,6 +2633,19 @@
       ]
     },
     {
+      "name": "human-signals",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "prisma-app",
+        "remix"
+      ]
+    },
+    {
       "name": "iconv-lite",
       "score": 7,
       "stacks": [
@@ -2791,7 +2653,7 @@
         "gatsby-react",
         "monorepo-tooling",
         "nest-api",
-        "node-cli",
+        "prisma-app",
         "remix",
         "webpack-react"
       ]
@@ -2810,6 +2672,19 @@
       ]
     },
     {
+      "name": "json-schema-traverse",
+      "score": 7,
+      "stacks": [
+        "astro-react",
+        "fastify-api",
+        "gatsby-react",
+        "next-react-ts",
+        "prisma-app",
+        "ts-eslint",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "locate-path",
       "score": 7,
       "stacks": [
@@ -2820,6 +2695,19 @@
         "remix",
         "ts-eslint",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "magic-string",
+      "score": 7,
+      "stacks": [
+        "astro-react",
+        "nuxt-ts",
+        "rollup-ts",
+        "sveltekit-ts",
+        "vite-svelte-ts",
+        "vite-vue-ts",
+        "vitest-ts"
       ]
     },
     {
@@ -2862,6 +2750,32 @@
       ]
     },
     {
+      "name": "napi-windows-process-start-time",
+      "score": 7,
+      "stacks": [
+        "astro-react",
+        "nuxt-ts",
+        "sveltekit-ts",
+        "vite-react-ts",
+        "vite-solid-ts",
+        "vite-svelte-ts",
+        "vite-vue-ts"
+      ]
+    },
+    {
+      "name": "npm-run-path",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "prisma-app",
+        "remix"
+      ]
+    },
+    {
       "name": "object-inspect",
       "score": 7,
       "stacks": [
@@ -2888,19 +2802,6 @@
       ]
     },
     {
-      "name": "onetime",
-      "score": 7,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "remix"
-      ]
-    },
-    {
       "name": "p-locate",
       "score": 7,
       "stacks": [
@@ -2924,6 +2825,45 @@
         "remix",
         "ts-eslint",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "readdirp",
+      "score": 7,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "nuxt-ts",
+        "prisma-app",
+        "remix",
+        "sveltekit-ts",
+        "vite-svelte-ts"
+      ]
+    },
+    {
+      "name": "shebang-command",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "next-react-ts",
+        "prisma-app",
+        "remix",
+        "ts-eslint"
+      ]
+    },
+    {
+      "name": "shebang-regex",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "next-react-ts",
+        "prisma-app",
+        "remix",
+        "ts-eslint"
       ]
     },
     {
@@ -2979,6 +2919,45 @@
       ]
     },
     {
+      "name": "signal-exit",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "prisma-app",
+        "remix"
+      ]
+    },
+    {
+      "name": "strip-final-newline",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "prisma-app",
+        "remix"
+      ]
+    },
+    {
+      "name": "tslib",
+      "score": 7,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "monorepo-tooling",
+        "nest-api",
+        "next-react-ts",
+        "rollup-ts",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "wrappy",
       "score": 7,
       "stacks": [
@@ -2989,45 +2968,6 @@
         "nest-api",
         "remix",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "y18n",
-      "score": 7,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "yargs",
-      "score": 7,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "yargs-parser",
-      "score": 7,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app"
       ]
     },
     {
@@ -3092,27 +3032,63 @@
       ]
     },
     {
-      "name": "ajv",
+      "name": "@isaacs/nonrecursive-glob-match",
       "score": 6,
       "stacks": [
-        "astro-react",
-        "fastify-api",
-        "gatsby-react",
+        "monorepo-tooling",
         "next-react-ts",
-        "ts-eslint",
-        "webpack-react"
+        "node-cli",
+        "nuxt-ts",
+        "prisma-app",
+        "ts-eslint"
       ]
     },
     {
-      "name": "ci-info",
+      "name": "cliui",
       "score": 6,
       "stacks": [
         "astro-react",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "nuxt-ts"
+      ]
+    },
+    {
+      "name": "color-convert",
+      "score": 6,
+      "stacks": [
         "cypress",
         "gatsby-react",
         "jest-ts",
         "monorepo-tooling",
-        "prisma-app"
+        "parcel",
+        "remix"
+      ]
+    },
+    {
+      "name": "color-name",
+      "score": 6,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "parcel",
+        "remix"
+      ]
+    },
+    {
+      "name": "content-type",
+      "score": 6,
+      "stacks": [
+        "express-api",
+        "gatsby-react",
+        "monorepo-tooling",
+        "nest-api",
+        "remix",
+        "webpack-react"
       ]
     },
     {
@@ -3125,18 +3101,6 @@
         "nuxt-ts",
         "remix",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "diff",
-      "score": 6,
-      "stacks": [
-        "astro-react",
-        "express-api",
-        "fastify-api",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "remix"
       ]
     },
     {
@@ -3176,6 +3140,18 @@
       ]
     },
     {
+      "name": "es-module-lexer",
+      "score": 6,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "jest-ts",
+        "nuxt-ts",
+        "remix",
+        "vitest-ts"
+      ]
+    },
+    {
       "name": "escape-html",
       "score": 6,
       "stacks": [
@@ -3212,18 +3188,6 @@
       ]
     },
     {
-      "name": "fast-deep-equal",
-      "score": 6,
-      "stacks": [
-        "astro-react",
-        "fastify-api",
-        "gatsby-react",
-        "next-react-ts",
-        "ts-eslint",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "fresh",
       "score": 6,
       "stacks": [
@@ -3245,6 +3209,18 @@
         "nuxt-ts",
         "remix",
         "vite-solid-ts"
+      ]
+    },
+    {
+      "name": "get-caller-file",
+      "score": 6,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "nuxt-ts"
       ]
     },
     {
@@ -3308,30 +3284,6 @@
       ]
     },
     {
-      "name": "is-docker",
-      "score": 6,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "prisma-app",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "is-fullwidth-code-point",
-      "score": 6,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "remix"
-      ]
-    },
-    {
       "name": "is-plain-obj",
       "score": 6,
       "stacks": [
@@ -3344,54 +3296,6 @@
       ]
     },
     {
-      "name": "json-schema-traverse",
-      "score": 6,
-      "stacks": [
-        "astro-react",
-        "fastify-api",
-        "gatsby-react",
-        "next-react-ts",
-        "ts-eslint",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "lodash",
-      "score": 6,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "nuxt-ts",
-        "prisma-app",
-        "remix",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "merge-stream",
-      "score": 6,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "nuxt-ts",
-        "remix",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "mimic-fn",
-      "score": 6,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "remix"
-      ]
-    },
-    {
       "name": "minimist",
       "score": 6,
       "stacks": [
@@ -3400,18 +3304,6 @@
         "jest-ts",
         "monorepo-tooling",
         "next-react-ts",
-        "remix"
-      ]
-    },
-    {
-      "name": "minipass",
-      "score": 6,
-      "stacks": [
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "nuxt-ts",
-        "prisma-app",
         "remix"
       ]
     },
@@ -3428,6 +3320,18 @@
       ]
     },
     {
+      "name": "obug",
+      "score": 6,
+      "stacks": [
+        "astro-react",
+        "nuxt-ts",
+        "prisma-app",
+        "vite-svelte-ts",
+        "vitest-ts",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "on-finished",
       "score": 6,
       "stacks": [
@@ -3437,6 +3341,18 @@
         "nuxt-ts",
         "remix",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "onetime",
+      "score": 6,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "remix"
       ]
     },
     {
@@ -3584,15 +3500,15 @@
       ]
     },
     {
-      "name": "ws",
+      "name": "y18n",
       "score": 6,
       "stacks": [
-        "cypress",
+        "astro-react",
         "gatsby-react",
-        "nuxt-ts",
-        "prisma-app",
-        "remix",
-        "webpack-react"
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "nuxt-ts"
       ]
     },
     {
@@ -3605,6 +3521,30 @@
         "mui-app",
         "prisma-app",
         "remix"
+      ]
+    },
+    {
+      "name": "yargs",
+      "score": 6,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "nuxt-ts"
+      ]
+    },
+    {
+      "name": "yargs-parser",
+      "score": 6,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "node-cli",
+        "nuxt-ts"
       ]
     },
     {
@@ -3982,6 +3922,17 @@
       ]
     },
     {
+      "name": "ci-info",
+      "score": 5,
+      "stacks": [
+        "astro-react",
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling"
+      ]
+    },
+    {
       "name": "cli-cursor",
       "score": 5,
       "stacks": [
@@ -3990,17 +3941,6 @@
         "monorepo-tooling",
         "node-cli",
         "remix"
-      ]
-    },
-    {
-      "name": "clsx",
-      "score": 5,
-      "stacks": [
-        "antd-app",
-        "astro-react",
-        "mui-app",
-        "sveltekit-ts",
-        "vite-svelte-ts"
       ]
     },
     {
@@ -4026,36 +3966,14 @@
       ]
     },
     {
-      "name": "cssesc",
+      "name": "diff",
       "score": 5,
       "stacks": [
-        "gatsby-react",
+        "astro-react",
+        "express-api",
+        "fastify-api",
         "monorepo-tooling",
-        "remix",
-        "tailwind-react",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "deepmerge",
-      "score": 5,
-      "stacks": [
-        "gatsby-react",
-        "jest-ts",
-        "nuxt-ts",
-        "rollup-ts",
-        "vite-svelte-ts"
-      ]
-    },
-    {
-      "name": "define-lazy-prop",
-      "score": 5,
-      "stacks": [
-        "gatsby-react",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "prisma-app",
-        "webpack-react"
+        "remix"
       ]
     },
     {
@@ -4100,6 +4018,17 @@
         "node-cli",
         "nuxt-ts",
         "prisma-app"
+      ]
+    },
+    {
+      "name": "fast-uri",
+      "score": 5,
+      "stacks": [
+        "astro-react",
+        "fastify-api",
+        "gatsby-react",
+        "prisma-app",
+        "webpack-react"
       ]
     },
     {
@@ -4191,14 +4120,25 @@
       ]
     },
     {
-      "name": "is-inside-container",
+      "name": "is-docker",
       "score": 5,
       "stacks": [
+        "astro-react",
         "gatsby-react",
-        "monorepo-tooling",
         "nuxt-ts",
         "prisma-app",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "is-fullwidth-code-point",
+      "score": 5,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "remix"
       ]
     },
     {
@@ -4232,17 +4172,6 @@
         "node-cli",
         "prisma-app",
         "remix"
-      ]
-    },
-    {
-      "name": "is-wsl",
-      "score": 5,
-      "stacks": [
-        "gatsby-react",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "prisma-app",
-        "webpack-react"
       ]
     },
     {
@@ -4290,6 +4219,39 @@
       ]
     },
     {
+      "name": "merge-stream",
+      "score": 5,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "remix",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "mimic-fn",
+      "score": 5,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "monorepo-tooling",
+        "remix"
+      ]
+    },
+    {
+      "name": "minipass",
+      "score": 5,
+      "stacks": [
+        "jest-ts",
+        "monorepo-tooling",
+        "nuxt-ts",
+        "prisma-app",
+        "remix"
+      ]
+    },
+    {
       "name": "normalize-path",
       "score": 5,
       "stacks": [
@@ -4309,28 +4271,6 @@
         "mui-app",
         "nest-api",
         "next-react-ts"
-      ]
-    },
-    {
-      "name": "obug",
-      "score": 5,
-      "stacks": [
-        "astro-react",
-        "nuxt-ts",
-        "vite-svelte-ts",
-        "vitest-ts",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "open",
-      "score": 5,
-      "stacks": [
-        "gatsby-react",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "prisma-app",
-        "webpack-react"
       ]
     },
     {
@@ -4385,6 +4325,17 @@
         "gatsby-react",
         "nest-api",
         "remix",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "require-from-string",
+      "score": 5,
+      "stacks": [
+        "astro-react",
+        "fastify-api",
+        "gatsby-react",
+        "prisma-app",
         "webpack-react"
       ]
     },
@@ -4466,6 +4417,17 @@
       ]
     },
     {
+      "name": "tinyexec",
+      "score": 5,
+      "stacks": [
+        "astro-react",
+        "monorepo-tooling",
+        "nuxt-ts",
+        "prisma-app",
+        "vitest-ts"
+      ]
+    },
+    {
       "name": "to-regex-range",
       "score": 5,
       "stacks": [
@@ -4477,17 +4439,6 @@
       ]
     },
     {
-      "name": "type-fest",
-      "score": 5,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "nuxt-ts",
-        "parcel"
-      ]
-    },
-    {
       "name": "type-is",
       "score": 5,
       "stacks": [
@@ -4496,6 +4447,17 @@
         "nest-api",
         "remix",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "undici",
+      "score": 5,
+      "stacks": [
+        "astro-react",
+        "monorepo-tooling",
+        "nuxt-ts",
+        "prisma-app",
+        "remix"
       ]
     },
     {
@@ -4527,6 +4489,28 @@
         "express-api",
         "gatsby-react",
         "nest-api",
+        "remix",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "verkit",
+      "score": 5,
+      "stacks": [
+        "astro-react",
+        "monorepo-tooling",
+        "nuxt-ts",
+        "prisma-app",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "ws",
+      "score": 5,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "prisma-app",
         "remix",
         "webpack-react"
       ]
@@ -4632,16 +4616,6 @@
       ]
     },
     {
-      "name": "@emnapi/runtime",
-      "score": 4,
-      "stacks": [
-        "astro-react",
-        "monorepo-tooling",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
       "name": "@esbuild/netbsd-arm64",
       "score": 4,
       "stacks": [
@@ -4732,13 +4706,13 @@
       ]
     },
     {
-      "name": "bundle-name",
+      "name": "cac",
       "score": 4,
       "stacks": [
         "monorepo-tooling",
         "nuxt-ts",
         "prisma-app",
-        "webpack-react"
+        "remix"
       ]
     },
     {
@@ -4772,20 +4746,20 @@
       ]
     },
     {
-      "name": "default-browser",
+      "name": "deepmerge",
       "score": 4,
       "stacks": [
-        "monorepo-tooling",
+        "gatsby-react",
+        "jest-ts",
         "nuxt-ts",
-        "prisma-app",
-        "webpack-react"
+        "rollup-ts"
       ]
     },
     {
-      "name": "default-browser-id",
+      "name": "define-lazy-prop",
       "score": 4,
       "stacks": [
-        "monorepo-tooling",
+        "gatsby-react",
         "nuxt-ts",
         "prisma-app",
         "webpack-react"
@@ -4852,16 +4826,6 @@
       ]
     },
     {
-      "name": "fast-uri",
-      "score": 4,
-      "stacks": [
-        "astro-react",
-        "fastify-api",
-        "gatsby-react",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "fastq",
       "score": 4,
       "stacks": [
@@ -4882,13 +4846,13 @@
       ]
     },
     {
-      "name": "foreground-child",
+      "name": "get-tsconfig",
       "score": 4,
       "stacks": [
-        "jest-ts",
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
+        "astro-react",
+        "drizzle-postgres",
+        "next-react-ts",
+        "prisma-app"
       ]
     },
     {
@@ -4912,16 +4876,6 @@
       ]
     },
     {
-      "name": "ini",
-      "score": 4,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "monorepo-tooling",
-        "nuxt-ts"
-      ]
-    },
-    {
       "name": "is-arrayish",
       "score": 4,
       "stacks": [
@@ -4932,12 +4886,32 @@
       ]
     },
     {
+      "name": "is-inside-container",
+      "score": 4,
+      "stacks": [
+        "gatsby-react",
+        "nuxt-ts",
+        "prisma-app",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "is-promise",
       "score": 4,
       "stacks": [
         "express-api",
         "gatsby-react",
         "nest-api",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "is-wsl",
+      "score": 4,
+      "stacks": [
+        "gatsby-react",
+        "nuxt-ts",
+        "prisma-app",
         "webpack-react"
       ]
     },
@@ -4982,6 +4956,16 @@
       ]
     },
     {
+      "name": "lodash",
+      "score": 4,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "remix",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "log-symbols",
       "score": 4,
       "stacks": [
@@ -5012,16 +4996,6 @@
       ]
     },
     {
-      "name": "mime",
-      "score": 4,
-      "stacks": [
-        "gatsby-react",
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
-      ]
-    },
-    {
       "name": "minizlib",
       "score": 4,
       "stacks": [
@@ -5032,13 +5006,13 @@
       ]
     },
     {
-      "name": "mrmime",
+      "name": "mri",
       "score": 4,
       "stacks": [
         "astro-react",
-        "nuxt-ts",
         "remix",
-        "sveltekit-ts"
+        "sveltekit-ts",
+        "vite-svelte-ts"
       ]
     },
     {
@@ -5058,6 +5032,16 @@
         "express-api",
         "gatsby-react",
         "remix",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "open",
+      "score": 4,
+      "stacks": [
+        "gatsby-react",
+        "nuxt-ts",
+        "prisma-app",
         "webpack-react"
       ]
     },
@@ -5132,23 +5116,13 @@
       ]
     },
     {
-      "name": "require-from-string",
+      "name": "resolve-pkg-maps",
       "score": 4,
       "stacks": [
         "astro-react",
-        "fastify-api",
-        "gatsby-react",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "retry",
-      "score": 4,
-      "stacks": [
-        "gatsby-react",
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
+        "drizzle-postgres",
+        "next-react-ts",
+        "prisma-app"
       ]
     },
     {
@@ -5159,46 +5133,6 @@
         "gatsby-react",
         "next-react-ts",
         "nuxt-ts"
-      ]
-    },
-    {
-      "name": "run-applescript",
-      "score": 4,
-      "stacks": [
-        "monorepo-tooling",
-        "nuxt-ts",
-        "prisma-app",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "sharp",
-      "score": 4,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "shell-quote",
-      "score": 4,
-      "stacks": [
-        "gatsby-react",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "std-env",
-      "score": 4,
-      "stacks": [
-        "astro-react",
-        "nuxt-ts",
-        "prisma-app",
-        "vitest-ts"
       ]
     },
     {
@@ -5222,16 +5156,6 @@
       ]
     },
     {
-      "name": "tinyexec",
-      "score": 4,
-      "stacks": [
-        "astro-react",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "vitest-ts"
-      ]
-    },
-    {
       "name": "tsconfig-paths",
       "score": 4,
       "stacks": [
@@ -5242,13 +5166,13 @@
       ]
     },
     {
-      "name": "undici",
+      "name": "type-fest",
       "score": 4,
       "stacks": [
-        "astro-react",
-        "monorepo-tooling",
+        "gatsby-react",
+        "jest-ts",
         "nuxt-ts",
-        "remix"
+        "parcel"
       ]
     },
     {
@@ -5259,16 +5183,6 @@
         "node-cli",
         "nuxt-ts",
         "prisma-app"
-      ]
-    },
-    {
-      "name": "verkit",
-      "score": 4,
-      "stacks": [
-        "astro-react",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "webpack-react"
       ]
     },
     {
@@ -5287,6 +5201,15 @@
         "gatsby-react",
         "nuxt-ts",
         "remix"
+      ]
+    },
+    {
+      "name": "@emnapi/runtime",
+      "score": 3,
+      "stacks": [
+        "astro-react",
+        "monorepo-tooling",
+        "next-react-ts"
       ]
     },
     {
@@ -5317,258 +5240,6 @@
       ]
     },
     {
-      "name": "@img/colour",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-darwin-arm64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-darwin-x64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-freebsd-wasm32",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-darwin-arm64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-darwin-x64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-linux-arm",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-linux-arm64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-linux-ppc64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-linux-riscv64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-linux-s390x",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-linux-x64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-linuxmusl-arm64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-libvips-linuxmusl-x64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-linux-arm",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-linux-arm64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-linux-ppc64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-linux-riscv64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-linux-s390x",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-linux-x64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-linuxmusl-arm64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-linuxmusl-x64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-wasm32",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-webcontainers-wasm32",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-win32-arm64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-win32-ia32",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@img/sharp-win32-x64",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "next-react-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@isaacs/cliui",
-      "score": 3,
-      "stacks": [
-        "jest-ts",
-        "nuxt-ts",
-        "remix"
-      ]
-    },
-    {
       "name": "@isaacs/fs-minipass",
       "score": 3,
       "stacks": [
@@ -5584,15 +5255,6 @@
         "gatsby-react",
         "nuxt-ts",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "@napi-rs/lzma-linux-x64-gnu",
-      "score": 3,
-      "stacks": [
-        "nuxt-ts",
-        "remix",
-        "rollup-ts"
       ]
     },
     {
@@ -5737,15 +5399,6 @@
         "gatsby-react",
         "jest-ts",
         "parcel"
-      ]
-    },
-    {
-      "name": "@pkgjs/parseargs",
-      "score": 3,
-      "stacks": [
-        "jest-ts",
-        "nuxt-ts",
-        "remix"
       ]
     },
     {
@@ -6181,6 +5834,15 @@
       ]
     },
     {
+      "name": "bare-buffer",
+      "score": 3,
+      "stacks": [
+        "gatsby-react",
+        "nuxt-ts",
+        "prisma-app"
+      ]
+    },
+    {
       "name": "bare-events",
       "score": 3,
       "stacks": [
@@ -6244,12 +5906,12 @@
       ]
     },
     {
-      "name": "cac",
+      "name": "bundle-name",
       "score": 3,
       "stacks": [
-        "monorepo-tooling",
         "nuxt-ts",
-        "remix"
+        "prisma-app",
+        "webpack-react"
       ]
     },
     {
@@ -6259,15 +5921,6 @@
         "gatsby-react",
         "next-react-ts",
         "remix"
-      ]
-    },
-    {
-      "name": "chardet",
-      "score": 3,
-      "stacks": [
-        "gatsby-react",
-        "monorepo-tooling",
-        "node-cli"
       ]
     },
     {
@@ -6295,6 +5948,15 @@
         "gatsby-react",
         "monorepo-tooling",
         "node-cli"
+      ]
+    },
+    {
+      "name": "clsx",
+      "score": 3,
+      "stacks": [
+        "antd-app",
+        "astro-react",
+        "mui-app"
       ]
     },
     {
@@ -6406,6 +6068,24 @@
       ]
     },
     {
+      "name": "default-browser",
+      "score": 3,
+      "stacks": [
+        "nuxt-ts",
+        "prisma-app",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "default-browser-id",
+      "score": 3,
+      "stacks": [
+        "nuxt-ts",
+        "prisma-app",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "define-data-property",
       "score": 3,
       "stacks": [
@@ -6487,15 +6167,6 @@
       ]
     },
     {
-      "name": "eastasianwidth",
-      "score": 3,
-      "stacks": [
-        "jest-ts",
-        "nuxt-ts",
-        "remix"
-      ]
-    },
-    {
       "name": "envinfo",
       "score": 3,
       "stacks": [
@@ -6559,12 +6230,12 @@
       ]
     },
     {
-      "name": "esrecurse",
+      "name": "esrap",
       "score": 3,
       "stacks": [
-        "gatsby-react",
-        "next-react-ts",
-        "ts-eslint"
+        "astro-react",
+        "sveltekit-ts",
+        "vite-svelte-ts"
       ]
     },
     {
@@ -6583,15 +6254,6 @@
         "gatsby-react",
         "nuxt-ts",
         "remix"
-      ]
-    },
-    {
-      "name": "eventemitter3",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "cypress",
-        "monorepo-tooling"
       ]
     },
     {
@@ -6694,6 +6356,15 @@
       ]
     },
     {
+      "name": "foreground-child",
+      "score": 3,
+      "stacks": [
+        "jest-ts",
+        "prisma-app",
+        "remix"
+      ]
+    },
+    {
       "name": "fraction.js",
       "score": 3,
       "stacks": [
@@ -6718,15 +6389,6 @@
         "gatsby-react",
         "next-react-ts",
         "remix"
-      ]
-    },
-    {
-      "name": "get-tsconfig",
-      "score": 3,
-      "stacks": [
-        "astro-react",
-        "drizzle-postgres",
-        "next-react-ts"
       ]
     },
     {
@@ -6781,6 +6443,15 @@
         "gatsby-react",
         "monorepo-tooling",
         "mui-app"
+      ]
+    },
+    {
+      "name": "ini",
+      "score": 3,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "monorepo-tooling"
       ]
     },
     {
@@ -6847,15 +6518,6 @@
       ]
     },
     {
-      "name": "jackspeak",
-      "score": 3,
-      "stacks": [
-        "jest-ts",
-        "nuxt-ts",
-        "remix"
-      ]
-    },
-    {
       "name": "jest-worker",
       "score": 3,
       "stacks": [
@@ -6892,15 +6554,6 @@
       ]
     },
     {
-      "name": "launch-editor",
-      "score": 3,
-      "stacks": [
-        "monorepo-tooling",
-        "nuxt-ts",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "levn",
       "score": 3,
       "stacks": [
@@ -6910,30 +6563,12 @@
       ]
     },
     {
-      "name": "lilconfig",
-      "score": 3,
-      "stacks": [
-        "gatsby-react",
-        "prisma-app",
-        "remix"
-      ]
-    },
-    {
       "name": "loader-utils",
       "score": 3,
       "stacks": [
         "gatsby-react",
         "nuxt-ts",
         "remix"
-      ]
-    },
-    {
-      "name": "lodash.debounce",
-      "score": 3,
-      "stacks": [
-        "gatsby-react",
-        "remix",
-        "webpack-react"
       ]
     },
     {
@@ -6964,21 +6599,21 @@
       ]
     },
     {
-      "name": "mri",
+      "name": "mime",
       "score": 3,
       "stacks": [
-        "remix",
-        "sveltekit-ts",
-        "vite-svelte-ts"
+        "gatsby-react",
+        "nuxt-ts",
+        "remix"
       ]
     },
     {
-      "name": "muggle-string",
+      "name": "mrmime",
       "score": 3,
       "stacks": [
         "astro-react",
-        "nuxt-ts",
-        "vite-vue-ts"
+        "remix",
+        "sveltekit-ts"
       ]
     },
     {
@@ -7060,15 +6695,6 @@
         "gatsby-react",
         "jest-ts",
         "monorepo-tooling"
-      ]
-    },
-    {
-      "name": "package-json-from-dist",
-      "score": 3,
-      "stacks": [
-        "jest-ts",
-        "nuxt-ts",
-        "remix"
       ]
     },
     {
@@ -7189,15 +6815,6 @@
       ]
     },
     {
-      "name": "proper-lockfile",
-      "score": 3,
-      "stacks": [
-        "gatsby-react",
-        "nuxt-ts",
-        "prisma-app"
-      ]
-    },
-    {
       "name": "pump",
       "score": 3,
       "stacks": [
@@ -7213,6 +6830,15 @@
         "gatsby-react",
         "next-react-ts",
         "ts-eslint"
+      ]
+    },
+    {
+      "name": "quansync",
+      "score": 3,
+      "stacks": [
+        "nuxt-ts",
+        "prisma-app",
+        "remix"
       ]
     },
     {
@@ -7252,12 +6878,12 @@
       ]
     },
     {
-      "name": "resolve-pkg-maps",
+      "name": "retry",
       "score": 3,
       "stacks": [
-        "astro-react",
-        "drizzle-postgres",
-        "next-react-ts"
+        "gatsby-react",
+        "prisma-app",
+        "remix"
       ]
     },
     {
@@ -7275,6 +6901,15 @@
       "stacks": [
         "express-api",
         "nest-api",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "run-applescript",
+      "score": 3,
+      "stacks": [
+        "nuxt-ts",
+        "prisma-app",
         "webpack-react"
       ]
     },
@@ -7333,6 +6968,24 @@
       ]
     },
     {
+      "name": "sharp",
+      "score": 3,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "shell-quote",
+      "score": 3,
+      "stacks": [
+        "gatsby-react",
+        "monorepo-tooling",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "slash",
       "score": 3,
       "stacks": [
@@ -7342,30 +6995,21 @@
       ]
     },
     {
+      "name": "std-env",
+      "score": 3,
+      "stacks": [
+        "nuxt-ts",
+        "prisma-app",
+        "vitest-ts"
+      ]
+    },
+    {
       "name": "streamx",
       "score": 3,
       "stacks": [
         "gatsby-react",
         "nuxt-ts",
         "prisma-app"
-      ]
-    },
-    {
-      "name": "string-width-cjs",
-      "score": 3,
-      "stacks": [
-        "jest-ts",
-        "nuxt-ts",
-        "remix"
-      ]
-    },
-    {
-      "name": "strip-ansi-cjs",
-      "score": 3,
-      "stacks": [
-        "jest-ts",
-        "nuxt-ts",
-        "remix"
       ]
     },
     {
@@ -7438,6 +7082,15 @@
         "gatsby-react",
         "next-react-ts",
         "ts-eslint"
+      ]
+    },
+    {
+      "name": "validate-npm-package-name",
+      "score": 3,
+      "stacks": [
+        "monorepo-tooling",
+        "prisma-app",
+        "remix"
       ]
     },
     {
@@ -7522,15 +7175,6 @@
       ]
     },
     {
-      "name": "wrap-ansi-cjs",
-      "score": 3,
-      "stacks": [
-        "jest-ts",
-        "nuxt-ts",
-        "remix"
-      ]
-    },
-    {
       "name": "write-file-atomic",
       "score": 3,
       "stacks": [
@@ -7568,14 +7212,6 @@
     },
     {
       "name": "@babel/helper-create-regexp-features-plugin",
-      "score": 2,
-      "stacks": [
-        "gatsby-react",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@babel/helper-define-polyfill-provider",
       "score": 2,
       "stacks": [
         "gatsby-react",
@@ -8295,6 +7931,222 @@
       ]
     },
     {
+      "name": "@img/colour",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-darwin-arm64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-darwin-x64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-freebsd-wasm32",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-darwin-arm64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-darwin-x64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-linux-arm",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-linux-arm64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-linux-ppc64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-linux-riscv64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-linux-s390x",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-linux-x64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-linuxmusl-arm64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-libvips-linuxmusl-x64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-linux-arm",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-linux-arm64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-linux-ppc64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-linux-riscv64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-linux-s390x",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-linux-x64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-linuxmusl-arm64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-linuxmusl-x64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-wasm32",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-webcontainers-wasm32",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-win32-arm64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-win32-ia32",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@img/sharp-win32-x64",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "next-react-ts"
+      ]
+    },
+    {
       "name": "@inquirer/ansi",
       "score": 2,
       "stacks": [
@@ -8420,6 +8272,14 @@
       "stacks": [
         "monorepo-tooling",
         "node-cli"
+      ]
+    },
+    {
+      "name": "@isaacs/cliui",
+      "score": 2,
+      "stacks": [
+        "jest-ts",
+        "remix"
       ]
     },
     {
@@ -8591,14 +8451,6 @@
       ]
     },
     {
-      "name": "@noble/hashes",
-      "score": 2,
-      "stacks": [
-        "prisma-app",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "@npmcli/fs",
       "score": 2,
       "stacks": [
@@ -8628,102 +8480,6 @@
       "stacks": [
         "monorepo-tooling",
         "remix"
-      ]
-    },
-    {
-      "name": "@octokit/auth-token",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/core",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/endpoint",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/graphql",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/openapi-types",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/plugin-paginate-rest",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/plugin-request-log",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/plugin-rest-endpoint-methods",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/request",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/request-error",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/rest",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@octokit/types",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
       ]
     },
     {
@@ -8935,19 +8691,19 @@
       ]
     },
     {
+      "name": "@pkgjs/parseargs",
+      "score": 2,
+      "stacks": [
+        "jest-ts",
+        "remix"
+      ]
+    },
+    {
       "name": "@pkgr/core",
       "score": 2,
       "stacks": [
         "jest-ts",
         "ts-eslint"
-      ]
-    },
-    {
-      "name": "@polka/url",
-      "score": 2,
-      "stacks": [
-        "nuxt-ts",
-        "sveltekit-ts"
       ]
     },
     {
@@ -9108,14 +8864,6 @@
       "stacks": [
         "express-api",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "@types/esrecurse",
-      "score": 2,
-      "stacks": [
-        "next-react-ts",
-        "ts-eslint"
       ]
     },
     {
@@ -9855,14 +9603,6 @@
       ]
     },
     {
-      "name": "babel-plugin-polyfill-corejs3",
-      "score": 2,
-      "stacks": [
-        "gatsby-react",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "bail",
       "score": 2,
       "stacks": [
@@ -9884,14 +9624,6 @@
       "stacks": [
         "express-api",
         "remix"
-      ]
-    },
-    {
-      "name": "before-after-hook",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
       ]
     },
     {
@@ -10007,6 +9739,14 @@
       ]
     },
     {
+      "name": "chardet",
+      "score": 2,
+      "stacks": [
+        "gatsby-react",
+        "monorepo-tooling"
+      ]
+    },
+    {
       "name": "clone-deep",
       "score": 2,
       "stacks": [
@@ -10060,14 +9800,6 @@
       "stacks": [
         "nuxt-ts",
         "prisma-app"
-      ]
-    },
-    {
-      "name": "core-js-compat",
-      "score": 2,
-      "stacks": [
-        "gatsby-react",
-        "webpack-react"
       ]
     },
     {
@@ -10223,11 +9955,27 @@
       ]
     },
     {
+      "name": "eastasianwidth",
+      "score": 2,
+      "stacks": [
+        "jest-ts",
+        "remix"
+      ]
+    },
+    {
       "name": "enhanced-resolve",
       "score": 2,
       "stacks": [
         "gatsby-react",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "env-paths",
+      "score": 2,
+      "stacks": [
+        "monorepo-tooling",
+        "prisma-app"
       ]
     },
     {
@@ -10335,11 +10083,27 @@
       ]
     },
     {
-      "name": "esrap",
+      "name": "eventemitter3",
       "score": 2,
       "stacks": [
-        "sveltekit-ts",
-        "vite-svelte-ts"
+        "cypress",
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "fast-decode-uri-component",
+      "score": 2,
+      "stacks": [
+        "fastify-api",
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "fast-querystring",
+      "score": 2,
+      "stacks": [
+        "fastify-api",
+        "prisma-app"
       ]
     },
     {
@@ -10363,6 +10127,14 @@
       "score": 2,
       "stacks": [
         "nuxt-ts",
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "find-my-way",
+      "score": 2,
+      "stacks": [
+        "fastify-api",
         "prisma-app"
       ]
     },
@@ -10519,14 +10291,6 @@
       ]
     },
     {
-      "name": "hasha",
-      "score": 2,
-      "stacks": [
-        "cypress",
-        "gatsby-react"
-      ]
-    },
-    {
       "name": "hashery",
       "score": 2,
       "stacks": [
@@ -10556,6 +10320,14 @@
       "stacks": [
         "express-api",
         "fastify-api"
+      ]
+    },
+    {
+      "name": "hookable",
+      "score": 2,
+      "stacks": [
+        "nuxt-ts",
+        "prisma-app"
       ]
     },
     {
@@ -10711,14 +10483,6 @@
       ]
     },
     {
-      "name": "is-installed-globally",
-      "score": 2,
-      "stacks": [
-        "cypress",
-        "nuxt-ts"
-      ]
-    },
-    {
       "name": "is-map",
       "score": 2,
       "stacks": [
@@ -10847,6 +10611,14 @@
       ]
     },
     {
+      "name": "jackspeak",
+      "score": 2,
+      "stacks": [
+        "jest-ts",
+        "remix"
+      ]
+    },
+    {
       "name": "javascript-stringify",
       "score": 2,
       "stacks": [
@@ -10864,14 +10636,6 @@
     },
     {
       "name": "jju",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "json-with-bigint",
       "score": 2,
       "stacks": [
         "monorepo-tooling",
@@ -10919,6 +10683,22 @@
       ]
     },
     {
+      "name": "launch-editor",
+      "score": 2,
+      "stacks": [
+        "monorepo-tooling",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "lilconfig",
+      "score": 2,
+      "stacks": [
+        "gatsby-react",
+        "remix"
+      ]
+    },
+    {
       "name": "lmdb",
       "score": 2,
       "stacks": [
@@ -10940,6 +10720,14 @@
       "stacks": [
         "sveltekit-ts",
         "vite-svelte-ts"
+      ]
+    },
+    {
+      "name": "lodash.debounce",
+      "score": 2,
+      "stacks": [
+        "gatsby-react",
+        "remix"
       ]
     },
     {
@@ -11108,6 +10896,14 @@
       "stacks": [
         "gatsby-react",
         "parcel"
+      ]
+    },
+    {
+      "name": "muggle-string",
+      "score": 2,
+      "stacks": [
+        "astro-react",
+        "vite-vue-ts"
       ]
     },
     {
@@ -11319,11 +11115,11 @@
       ]
     },
     {
-      "name": "p-timeout",
+      "name": "package-json-from-dist",
       "score": 2,
       "stacks": [
-        "astro-react",
-        "monorepo-tooling"
+        "jest-ts",
+        "remix"
       ]
     },
     {
@@ -11359,18 +11155,18 @@
       ]
     },
     {
-      "name": "pend",
-      "score": 2,
-      "stacks": [
-        "cypress",
-        "prisma-app"
-      ]
-    },
-    {
       "name": "perfect-debounce",
       "score": 2,
       "stacks": [
         "nuxt-ts",
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "pg-connection-string",
+      "score": 2,
+      "stacks": [
+        "drizzle-postgres",
         "prisma-app"
       ]
     },
@@ -11388,6 +11184,22 @@
       "stacks": [
         "gatsby-react",
         "remix"
+      ]
+    },
+    {
+      "name": "postgres",
+      "score": 2,
+      "stacks": [
+        "drizzle-postgres",
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "postgres-array",
+      "score": 2,
+      "stacks": [
+        "drizzle-postgres",
+        "prisma-app"
       ]
     },
     {
@@ -11423,6 +11235,14 @@
       ]
     },
     {
+      "name": "proper-lockfile",
+      "score": 2,
+      "stacks": [
+        "gatsby-react",
+        "prisma-app"
+      ]
+    },
+    {
       "name": "property-information",
       "score": 2,
       "stacks": [
@@ -11431,27 +11251,11 @@
       ]
     },
     {
-      "name": "proxy-from-env",
-      "score": 2,
-      "stacks": [
-        "cypress",
-        "gatsby-react"
-      ]
-    },
-    {
       "name": "qified",
       "score": 2,
       "stacks": [
         "next-react-ts",
         "ts-eslint"
-      ]
-    },
-    {
-      "name": "quansync",
-      "score": 2,
-      "stacks": [
-        "nuxt-ts",
-        "remix"
       ]
     },
     {
@@ -11508,14 +11312,6 @@
       "stacks": [
         "gatsby-react",
         "react-state"
-      ]
-    },
-    {
-      "name": "reflect-metadata",
-      "score": 2,
-      "stacks": [
-        "nest-api",
-        "webpack-react"
       ]
     },
     {
@@ -11599,6 +11395,14 @@
       ]
     },
     {
+      "name": "ret",
+      "score": 2,
+      "stacks": [
+        "fastify-api",
+        "prisma-app"
+      ]
+    },
+    {
       "name": "rfdc",
       "score": 2,
       "stacks": [
@@ -11628,6 +11432,14 @@
       "stacks": [
         "gatsby-react",
         "next-react-ts"
+      ]
+    },
+    {
+      "name": "safe-regex2",
+      "score": 2,
+      "stacks": [
+        "fastify-api",
+        "prisma-app"
       ]
     },
     {
@@ -11684,14 +11496,6 @@
       "stacks": [
         "gatsby-react",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "sirv",
-      "score": 2,
-      "stacks": [
-        "nuxt-ts",
-        "sveltekit-ts"
       ]
     },
     {
@@ -11783,6 +11587,14 @@
       ]
     },
     {
+      "name": "string-width-cjs",
+      "score": 2,
+      "stacks": [
+        "jest-ts",
+        "remix"
+      ]
+    },
+    {
       "name": "string.prototype.includes",
       "score": 2,
       "stacks": [
@@ -11835,6 +11647,14 @@
       "score": 2,
       "stacks": [
         "astro-react",
+        "remix"
+      ]
+    },
+    {
+      "name": "strip-ansi-cjs",
+      "score": 2,
+      "stacks": [
+        "jest-ts",
         "remix"
       ]
     },
@@ -11927,14 +11747,6 @@
       ]
     },
     {
-      "name": "tiny-invariant",
-      "score": 2,
-      "stacks": [
-        "nuxt-ts",
-        "prisma-app"
-      ]
-    },
-    {
       "name": "tinyclip",
       "score": 2,
       "stacks": [
@@ -11951,11 +11763,11 @@
       ]
     },
     {
-      "name": "totalist",
+      "name": "tree-kill",
       "score": 2,
       "stacks": [
-        "nuxt-ts",
-        "sveltekit-ts"
+        "cypress",
+        "prisma-app"
       ]
     },
     {
@@ -12071,14 +11883,6 @@
       ]
     },
     {
-      "name": "unenv",
-      "score": 2,
-      "stacks": [
-        "nuxt-ts",
-        "prisma-app"
-      ]
-    },
-    {
       "name": "unicode-canonical-property-names-ecmascript",
       "score": 2,
       "stacks": [
@@ -12159,14 +11963,6 @@
       ]
     },
     {
-      "name": "universal-user-agent",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
-        "prisma-app"
-      ]
-    },
-    {
       "name": "unrs-resolver",
       "score": 2,
       "stacks": [
@@ -12219,14 +12015,6 @@
       "score": 2,
       "stacks": [
         "prisma-app",
-        "remix"
-      ]
-    },
-    {
-      "name": "validate-npm-package-name",
-      "score": 2,
-      "stacks": [
-        "monorepo-tooling",
         "remix"
       ]
     },
@@ -12391,6 +12179,14 @@
       ]
     },
     {
+      "name": "wrap-ansi-cjs",
+      "score": 2,
+      "stacks": [
+        "jest-ts",
+        "remix"
+      ]
+    },
+    {
       "name": "xtend",
       "score": 2,
       "stacks": [
@@ -12404,14 +12200,6 @@
       "stacks": [
         "astro-react",
         "gatsby-react"
-      ]
-    },
-    {
-      "name": "yauzl",
-      "score": 2,
-      "stacks": [
-        "cypress",
-        "prisma-app"
       ]
     },
     {
@@ -12436,20 +12224,6 @@
       "stacks": [
         "astro-react",
         "remix"
-      ]
-    },
-    {
-      "name": "@alchemy.run/cloudflare-runtime",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@alchemy.run/floci",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
       ]
     },
     {
@@ -12670,7 +12444,28 @@
       ]
     },
     {
+      "name": "@astrojs/react-renderer",
+      "score": 1,
+      "stacks": [
+        "astro-react"
+      ]
+    },
+    {
+      "name": "@astrojs/runtime",
+      "score": 1,
+      "stacks": [
+        "astro-react"
+      ]
+    },
+    {
       "name": "@astrojs/telemetry",
+      "score": 1,
+      "stacks": [
+        "astro-react"
+      ]
+    },
+    {
+      "name": "@astrojs/vite-plugin-astro",
       "score": 1,
       "stacks": [
         "astro-react"
@@ -12685,6 +12480,13 @@
     },
     {
       "name": "@babel/eslint-parser",
+      "score": 1,
+      "stacks": [
+        "gatsby-react"
+      ]
+    },
+    {
+      "name": "@babel/helper-define-polyfill-provider",
       "score": 1,
       "stacks": [
         "gatsby-react"
@@ -12936,6 +12738,13 @@
       ]
     },
     {
+      "name": "@bruits/satteri-android-arm64",
+      "score": 1,
+      "stacks": [
+        "astro-react"
+      ]
+    },
+    {
       "name": "@bruits/satteri-darwin-arm64",
       "score": 1,
       "stacks": [
@@ -12944,6 +12753,13 @@
     },
     {
       "name": "@bruits/satteri-darwin-x64",
+      "score": 1,
+      "stacks": [
+        "astro-react"
+      ]
+    },
+    {
+      "name": "@bruits/satteri-freebsd-x64",
       "score": 1,
       "stacks": [
         "astro-react"
@@ -13118,87 +12934,10 @@
       ]
     },
     {
-      "name": "@chevrotain/cst-dts-gen",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@chevrotain/gast",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@chevrotain/types",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@chevrotain/utils",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
       "name": "@cloudflare/kv-asset-handler",
       "score": 1,
       "stacks": [
         "nuxt-ts"
-      ]
-    },
-    {
-      "name": "@cloudflare/unenv-preset",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@cloudflare/workerd-darwin-64",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@cloudflare/workerd-darwin-arm64",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@cloudflare/workerd-linux-64",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@cloudflare/workerd-linux-arm64",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@cloudflare/workerd-windows-64",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@cloudflare/workers-types",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
       ]
     },
     {
@@ -13244,6 +12983,13 @@
       ]
     },
     {
+      "name": "@devframes/hub-ui-onboard",
+      "score": 1,
+      "stacks": [
+        "nuxt-ts"
+      ]
+    },
+    {
       "name": "@discoveryjs/json-ext",
       "score": 1,
       "stacks": [
@@ -13251,28 +12997,7 @@
       ]
     },
     {
-      "name": "@distilled.cloud/acme",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/aws",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/axiom",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/cloudflare",
+      "name": "@distilled.cloud/aws4signer",
       "score": 1,
       "stacks": [
         "prisma-app"
@@ -13286,62 +13011,6 @@
       ]
     },
     {
-      "name": "@distilled.cloud/doppler",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/fly-io",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/gcp",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/hetzner",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/iceberg",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/infisical",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/neon",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/planetscale",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
       "name": "@distilled.cloud/prisma",
       "score": 1,
       "stacks": [
@@ -13349,28 +13018,14 @@
       ]
     },
     {
-      "name": "@distilled.cloud/railway",
+      "name": "@distilled.cloud/s3",
       "score": 1,
       "stacks": [
         "prisma-app"
       ]
     },
     {
-      "name": "@distilled.cloud/stripe",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/turso",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@distilled.cloud/zerossl",
+      "name": "@distilled.cloud/upload",
       "score": 1,
       "stacks": [
         "prisma-app"
@@ -13405,21 +13060,21 @@
       ]
     },
     {
-      "name": "@effect/sql-d1",
+      "name": "@effect/platform-bun",
       "score": 1,
       "stacks": [
         "prisma-app"
       ]
     },
     {
-      "name": "@effect/sql-sqlite-do",
+      "name": "@effect/platform-node",
       "score": 1,
       "stacks": [
         "prisma-app"
       ]
     },
     {
-      "name": "@effect/vitest",
+      "name": "@effect/platform-node-shared",
       "score": 1,
       "stacks": [
         "prisma-app"
@@ -13825,13 +13480,6 @@
       ]
     },
     {
-      "name": "@hono/node-server",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
       "name": "@humanwhocodes/config-array",
       "score": 1,
       "stacks": [
@@ -13843,20 +13491,6 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
-      ]
-    },
-    {
-      "name": "@ioredis/commands",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
-      "name": "@isaacs/nonrecursive-glob-match",
-      "score": 1,
-      "stacks": [
-        "node-cli"
       ]
     },
     {
@@ -14126,97 +13760,6 @@
       ]
     },
     {
-      "name": "@libsql/client",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/core",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/darwin-arm64",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/darwin-x64",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/hrana-client",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/isomorphic-ws",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/linux-arm-gnueabihf",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/linux-arm-musleabihf",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/linux-arm64-gnu",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/linux-arm64-musl",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/linux-x64-gnu",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/linux-x64-musl",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@libsql/win32-x64-msvc",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
       "name": "@lukeed/csprng",
       "score": 1,
       "stacks": [
@@ -14242,13 +13785,6 @@
       "score": 1,
       "stacks": [
         "remix"
-      ]
-    },
-    {
-      "name": "@mrleebo/prisma-ast",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
       ]
     },
     {
@@ -14308,20 +13844,6 @@
       ]
     },
     {
-      "name": "@neon-rs/load",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@neon/functions",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
       "name": "@nestjs/common",
       "score": 1,
       "stacks": [
@@ -14358,6 +13880,90 @@
     },
     {
       "name": "@next/eslint-plugin-next",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-darwin-arm64",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-darwin-x64",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-freebsd-wasm",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-linux-arm64-gnu",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-linux-arm64-musl",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-linux-riscv64-gnu",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-linux-x64-gnu",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-linux-x64-musl",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-webcontainers-wasm",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-win32-arm64-msvc",
+      "score": 1,
+      "stacks": [
+        "next-react-ts"
+      ]
+    },
+    {
+      "name": "@next/safe-image-optimization-win32-x64-msvc",
       "score": 1,
       "stacks": [
         "next-react-ts"
@@ -14424,6 +14030,13 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "@noble/hashes",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -14518,21 +14131,7 @@
       ]
     },
     {
-      "name": "@nuxt/devtools",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
-      "name": "@nuxt/devtools-kit",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
-      "name": "@nuxt/devtools-wizard",
+      "name": "@nuxt/devtools-onboard",
       "score": 1,
       "stacks": [
         "nuxt-ts"
@@ -14547,6 +14146,13 @@
     },
     {
       "name": "@nuxt/nitro-server",
+      "score": 1,
+      "stacks": [
+        "nuxt-ts"
+      ]
+    },
+    {
+      "name": "@nuxt/nitro-v3-server",
       "score": 1,
       "stacks": [
         "nuxt-ts"
@@ -14658,10 +14264,38 @@
       ]
     },
     {
-      "name": "@octokit/openapi-webhooks-types",
+      "name": "@octokit/auth-token",
       "score": 1,
       "stacks": [
-        "prisma-app"
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@octokit/core",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@octokit/endpoint",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@octokit/graphql",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@octokit/openapi-types",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
       ]
     },
     {
@@ -14672,17 +14306,52 @@
       ]
     },
     {
-      "name": "@octokit/webhooks",
+      "name": "@octokit/plugin-paginate-rest",
       "score": 1,
       "stacks": [
-        "prisma-app"
+        "monorepo-tooling"
       ]
     },
     {
-      "name": "@octokit/webhooks-methods",
+      "name": "@octokit/plugin-request-log",
       "score": 1,
       "stacks": [
-        "prisma-app"
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@octokit/plugin-rest-endpoint-methods",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@octokit/request",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@octokit/request-error",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@octokit/rest",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@octokit/types",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
       ]
     },
     {
@@ -14987,90 +14656,6 @@
       ]
     },
     {
-      "name": "@peculiar/asn1-cms",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/asn1-csr",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/asn1-ecc",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/asn1-pfx",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/asn1-pkcs8",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/asn1-pkcs9",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/asn1-rsa",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/asn1-schema",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/asn1-x509",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/asn1-x509-attr",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/utils",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "@peculiar/x509",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
       "name": "@pinojs/redact",
       "score": 1,
       "stacks": [
@@ -15117,6 +14702,13 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "@polka/url",
+      "score": 1,
+      "stacks": [
+        "sveltekit-ts"
       ]
     },
     {
@@ -15183,6 +14775,13 @@
       ]
     },
     {
+      "name": "@prisma/composer-prisma-cloud",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "@prisma/compute-sdk",
       "score": 1,
       "stacks": [
@@ -15218,7 +14817,28 @@
       ]
     },
     {
+      "name": "@prisma/orm-family-sql",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "@prisma/orm-framework",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@prisma/orm-postgres",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@prisma/orm-target-postgres",
       "score": 1,
       "stacks": [
         "prisma-app"
@@ -15239,7 +14859,14 @@
       ]
     },
     {
-      "name": "@puppeteer/browsers",
+      "name": "@prisma/streams-local",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@quansync/fs",
       "score": 1,
       "stacks": [
         "prisma-app"
@@ -15883,6 +15510,13 @@
       ]
     },
     {
+      "name": "@solidjs/signals",
+      "score": 1,
+      "stacks": [
+        "vite-solid-ts"
+      ]
+    },
+    {
       "name": "@speed-highlight/core",
       "score": 1,
       "stacks": [
@@ -16149,20 +15783,6 @@
       ]
     },
     {
-      "name": "@types/aws-lambda",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@types/bonjour",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
       "name": "@types/cacheable-request",
       "score": 1,
       "stacks": [
@@ -16408,13 +16028,6 @@
       ]
     },
     {
-      "name": "@types/use-sync-external-store",
-      "score": 1,
-      "stacks": [
-        "react-state"
-      ]
-    },
-    {
       "name": "@types/yargs",
       "score": 1,
       "stacks": [
@@ -16597,13 +16210,6 @@
       ]
     },
     {
-      "name": "@vue/devtools-core",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
       "name": "@vue/devtools-kit",
       "score": 1,
       "stacks": [
@@ -16636,6 +16242,181 @@
       "score": 1,
       "stacks": [
         "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-android-arm64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-darwin-arm64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-darwin-x64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-freebsd-x64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-linux-arm-gnu",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-linux-arm-musl",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-linux-arm64-gnu",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-linux-arm64-musl",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-linux-x64-gnu",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-linux-x64-musl",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-win32-arm64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-codegen/binding-win32-x64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-android-arm64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-darwin-arm64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-darwin-x64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-freebsd-x64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-linux-arm-gnu",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-linux-arm-musl",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-linux-arm64-gnu",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-linux-arm64-musl",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-linux-x64-gnu",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-linux-x64-musl",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-win32-arm64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-parser/binding-win32-x64",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "@yuku-toolchain/types",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -16761,7 +16542,7 @@
       "name": "ansis",
       "score": 1,
       "stacks": [
-        "nuxt-ts"
+        "prisma-app"
       ]
     },
     {
@@ -16780,13 +16561,6 @@
     },
     {
       "name": "archiver",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
-      "name": "archiver-utils",
       "score": 1,
       "stacks": [
         "nuxt-ts"
@@ -16846,13 +16620,6 @@
       "score": 1,
       "stacks": [
         "cypress"
-      ]
-    },
-    {
-      "name": "asn1js",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
       ]
     },
     {
@@ -16940,6 +16707,13 @@
       ]
     },
     {
+      "name": "aws-ssl-profiles",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "aws4",
       "score": 1,
       "stacks": [
@@ -17004,6 +16778,13 @@
     },
     {
       "name": "babel-plugin-polyfill-corejs2",
+      "score": 1,
+      "stacks": [
+        "gatsby-react"
+      ]
+    },
+    {
+      "name": "babel-plugin-polyfill-corejs3",
       "score": 1,
       "stacks": [
         "gatsby-react"
@@ -17087,6 +16868,13 @@
       ]
     },
     {
+      "name": "before-after-hook",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
+      ]
+    },
+    {
       "name": "better-opn",
       "score": 1,
       "stacks": [
@@ -17105,6 +16893,13 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "bignumber.js",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -17164,13 +16959,6 @@
       ]
     },
     {
-      "name": "bytestreamjs",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
       "name": "cache-manager",
       "score": 1,
       "stacks": [
@@ -17203,13 +16991,6 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
-      ]
-    },
-    {
-      "name": "capnp-es",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
       ]
     },
     {
@@ -17266,13 +17047,6 @@
       "score": 1,
       "stacks": [
         "remix"
-      ]
-    },
-    {
-      "name": "chevrotain",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
       ]
     },
     {
@@ -17371,13 +17145,6 @@
       "score": 1,
       "stacks": [
         "prisma-app"
-      ]
-    },
-    {
-      "name": "cluster-key-slot",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
       ]
     },
     {
@@ -17556,6 +17323,13 @@
       ]
     },
     {
+      "name": "core-js-compat",
+      "score": 1,
+      "stacks": [
+        "gatsby-react"
+      ]
+    },
+    {
       "name": "core-js-pure",
       "score": 1,
       "stacks": [
@@ -17623,6 +17397,13 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "cssesc",
+      "score": 1,
+      "stacks": [
+        "tailwind-react"
       ]
     },
     {
@@ -17738,13 +17519,6 @@
       ]
     },
     {
-      "name": "denque",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
       "name": "dependency-graph",
       "score": 1,
       "stacks": [
@@ -17801,6 +17575,13 @@
       ]
     },
     {
+      "name": "dotenv-flow",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "drizzle-kit",
       "score": 1,
       "stacks": [
@@ -17819,6 +17600,13 @@
       "score": 1,
       "stacks": [
         "astro-react"
+      ]
+    },
+    {
+      "name": "dts-resolver",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -17871,6 +17659,13 @@
       ]
     },
     {
+      "name": "empathic",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "engine.io",
       "score": 1,
       "stacks": [
@@ -17896,13 +17691,6 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
-      ]
-    },
-    {
-      "name": "env-paths",
-      "score": 1,
-      "stacks": [
-        "monorepo-tooling"
       ]
     },
     {
@@ -18047,6 +17835,13 @@
     },
     {
       "name": "esniff",
+      "score": 1,
+      "stacks": [
+        "gatsby-react"
+      ]
+    },
+    {
+      "name": "esrecurse",
       "score": 1,
       "stacks": [
         "gatsby-react"
@@ -18200,13 +17995,6 @@
       ]
     },
     {
-      "name": "fast-decode-uri-component",
-      "score": 1,
-      "stacks": [
-        "fastify-api"
-      ]
-    },
-    {
       "name": "fast-diff",
       "score": 1,
       "stacks": [
@@ -18215,20 +18003,6 @@
     },
     {
       "name": "fast-json-stringify",
-      "score": 1,
-      "stacks": [
-        "fastify-api"
-      ]
-    },
-    {
-      "name": "fast-npm-meta",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
-      "name": "fast-querystring",
       "score": 1,
       "stacks": [
         "fastify-api"
@@ -18330,13 +18104,6 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
-      ]
-    },
-    {
-      "name": "find-my-way",
-      "score": 1,
-      "stacks": [
-        "fastify-api"
       ]
     },
     {
@@ -18543,6 +18310,13 @@
       ]
     },
     {
+      "name": "generate-function",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "get-package-type",
       "score": 1,
       "stacks": [
@@ -18596,13 +18370,6 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
-      ]
-    },
-    {
-      "name": "global-directory",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
       ]
     },
     {
@@ -18704,6 +18471,13 @@
       ]
     },
     {
+      "name": "hasha",
+      "score": 1,
+      "stacks": [
+        "gatsby-react"
+      ]
+    },
+    {
       "name": "hast-util-to-estree",
       "score": 1,
       "stacks": [
@@ -18743,20 +18517,6 @@
       "score": 1,
       "stacks": [
         "mui-app"
-      ]
-    },
-    {
-      "name": "hono",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "hookable",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
       ]
     },
     {
@@ -18809,13 +18569,6 @@
       ]
     },
     {
-      "name": "http-status-codes",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
       "name": "http2-wrapper",
       "score": 1,
       "stacks": [
@@ -18844,13 +18597,6 @@
       ]
     },
     {
-      "name": "image-meta",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
       "name": "immutable",
       "score": 1,
       "stacks": [
@@ -18869,6 +18615,13 @@
       "score": 1,
       "stacks": [
         "monorepo-tooling"
+      ]
+    },
+    {
+      "name": "import-without-cache",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -18911,13 +18664,6 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
-      ]
-    },
-    {
-      "name": "ioredis",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
       ]
     },
     {
@@ -19019,6 +18765,13 @@
       ]
     },
     {
+      "name": "is-installed-globally",
+      "score": 1,
+      "stacks": [
+        "cypress"
+      ]
+    },
+    {
       "name": "is-invalid-path",
       "score": 1,
       "stacks": [
@@ -19040,17 +18793,17 @@
       ]
     },
     {
-      "name": "is-network-error",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
       "name": "is-obj",
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "is-property",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -19341,17 +19094,17 @@
       ]
     },
     {
+      "name": "jose",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "jotai",
       "score": 1,
       "stacks": [
         "react-state"
-      ]
-    },
-    {
-      "name": "js-base64",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
       ]
     },
     {
@@ -19401,6 +19154,13 @@
       "score": 1,
       "stacks": [
         "cypress"
+      ]
+    },
+    {
+      "name": "json-with-bigint",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
       ]
     },
     {
@@ -19485,27 +19245,6 @@
       "score": 1,
       "stacks": [
         "monorepo-tooling"
-      ]
-    },
-    {
-      "name": "libsodium",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "libsodium-wrappers",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "libsql",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
       ]
     },
     {
@@ -19635,13 +19374,6 @@
       ]
     },
     {
-      "name": "lodash.truncate",
-      "score": 1,
-      "stacks": [
-        "gatsby-react"
-      ]
-    },
-    {
       "name": "lodash.uniq",
       "score": 1,
       "stacks": [
@@ -19653,6 +19385,13 @@
       "score": 1,
       "stacks": [
         "cypress"
+      ]
+    },
+    {
+      "name": "long",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -19681,6 +19420,13 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "lru.min",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -20058,7 +19804,7 @@
       "name": "modern-tar",
       "score": 1,
       "stacks": [
-        "prisma-app"
+        "nuxt-ts"
       ]
     },
     {
@@ -20083,10 +19829,10 @@
       ]
     },
     {
-      "name": "nanotar",
+      "name": "mysql2",
       "score": 1,
       "stacks": [
-        "nuxt-ts"
+        "prisma-app"
       ]
     },
     {
@@ -20342,10 +20088,10 @@
       ]
     },
     {
-      "name": "p-retry",
+      "name": "p-timeout",
       "score": 1,
       "stacks": [
-        "webpack-react"
+        "monorepo-tooling"
       ]
     },
     {
@@ -20461,6 +20207,13 @@
       ]
     },
     {
+      "name": "pend",
+      "score": 1,
+      "stacks": [
+        "cypress"
+      ]
+    },
+    {
       "name": "performance-now",
       "score": 1,
       "stacks": [
@@ -20489,10 +20242,10 @@
       ]
     },
     {
-      "name": "pg-connection-string",
+      "name": "pg-cursor",
       "score": 1,
       "stacks": [
-        "drizzle-postgres"
+        "prisma-app"
       ]
     },
     {
@@ -20594,13 +20347,6 @@
       ]
     },
     {
-      "name": "pkijs",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
       "name": "platform",
       "score": 1,
       "stacks": [
@@ -20619,6 +20365,13 @@
       "score": 1,
       "stacks": [
         "playwright"
+      ]
+    },
+    {
+      "name": "pluralize",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -20825,20 +20578,6 @@
       ]
     },
     {
-      "name": "postgres",
-      "score": 1,
-      "stacks": [
-        "drizzle-postgres"
-      ]
-    },
-    {
-      "name": "postgres-array",
-      "score": 1,
-      "stacks": [
-        "drizzle-postgres"
-      ]
-    },
-    {
       "name": "postgres-bytea",
       "score": 1,
       "stacks": [
@@ -20951,13 +20690,6 @@
       ]
     },
     {
-      "name": "promise-limit",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
       "name": "promise-retry",
       "score": 1,
       "stacks": [
@@ -21000,6 +20732,13 @@
       ]
     },
     {
+      "name": "proxy-from-env",
+      "score": 1,
+      "stacks": [
+        "cypress"
+      ]
+    },
+    {
       "name": "pseudomap",
       "score": 1,
       "stacks": [
@@ -21018,20 +20757,6 @@
       "score": 1,
       "stacks": [
         "jest-ts"
-      ]
-    },
-    {
-      "name": "pvtsutils",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "pvutils",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
       ]
     },
     {
@@ -21154,17 +20879,10 @@
       ]
     },
     {
-      "name": "redis-errors",
+      "name": "reflect-metadata",
       "score": 1,
       "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
-      "name": "redis-parser",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
+        "nest-api"
       ]
     },
     {
@@ -21186,13 +20904,6 @@
       "score": 1,
       "stacks": [
         "astro-react"
-      ]
-    },
-    {
-      "name": "regexp-to-ast",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
       ]
     },
     {
@@ -21336,13 +21047,6 @@
       ]
     },
     {
-      "name": "ret",
-      "score": 1,
-      "stacks": [
-        "fastify-api"
-      ]
-    },
-    {
       "name": "retext-smartypants",
       "score": 1,
       "stacks": [
@@ -21354,6 +21058,13 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "rolldown-plugin-dts",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -21375,13 +21086,6 @@
       "score": 1,
       "stacks": [
         "nuxt-ts"
-      ]
-    },
-    {
-      "name": "safe-regex2",
-      "score": 1,
-      "stacks": [
-        "fastify-api"
       ]
     },
     {
@@ -21417,13 +21121,6 @@
       "score": 1,
       "stacks": [
         "fastify-api"
-      ]
-    },
-    {
-      "name": "selfsigned",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
       ]
     },
     {
@@ -21515,6 +21212,13 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "sirv",
+      "score": 1,
+      "stacks": [
+        "sveltekit-ts"
       ]
     },
     {
@@ -21637,6 +21341,13 @@
       ]
     },
     {
+      "name": "sql-escaper",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "srvx",
       "score": 1,
       "stacks": [
@@ -21683,13 +21394,6 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
-      ]
-    },
-    {
-      "name": "standard-as-callback",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
       ]
     },
     {
@@ -21763,13 +21467,6 @@
       ]
     },
     {
-      "name": "structured-clone-es",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
       "name": "styled-jsx",
       "score": 1,
       "stacks": [
@@ -21823,6 +21520,13 @@
       "score": 1,
       "stacks": [
         "tailwind-react"
+      ]
+    },
+    {
+      "name": "temporal-spec",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
@@ -21917,6 +21621,13 @@
       ]
     },
     {
+      "name": "tiny-invariant",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "tinybench",
       "score": 1,
       "stacks": [
@@ -21973,6 +21684,13 @@
       ]
     },
     {
+      "name": "totalist",
+      "score": 1,
+      "stacks": [
+        "sveltekit-ts"
+      ]
+    },
+    {
       "name": "tough-cookie",
       "score": 1,
       "stacks": [
@@ -21984,13 +21702,6 @@
       "score": 1,
       "stacks": [
         "webpack-react"
-      ]
-    },
-    {
-      "name": "tree-kill",
-      "score": 1,
-      "stacks": [
-        "cypress"
       ]
     },
     {
@@ -22015,6 +21726,20 @@
       ]
     },
     {
+      "name": "ts-toolbelt",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "tsdown",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "tsutils",
       "score": 1,
       "stacks": [
@@ -22026,13 +21751,6 @@
       "score": 1,
       "stacks": [
         "drizzle-postgres"
-      ]
-    },
-    {
-      "name": "tsyringe",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
       ]
     },
     {
@@ -22141,7 +21859,21 @@
       ]
     },
     {
+      "name": "unconfig-core",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
       "name": "unctx",
+      "score": 1,
+      "stacks": [
+        "nuxt-ts"
+      ]
+    },
+    {
+      "name": "unenv",
       "score": 1,
       "stacks": [
         "nuxt-ts"
@@ -22215,6 +21947,13 @@
       "score": 1,
       "stacks": [
         "remix"
+      ]
+    },
+    {
+      "name": "universal-user-agent",
+      "score": 1,
+      "stacks": [
+        "monorepo-tooling"
       ]
     },
     {
@@ -22302,13 +22041,6 @@
       ]
     },
     {
-      "name": "use-sync-external-store",
-      "score": 1,
-      "stacks": [
-        "react-state"
-      ]
-    },
-    {
       "name": "util",
       "score": 1,
       "stacks": [
@@ -22365,28 +22097,7 @@
       ]
     },
     {
-      "name": "vite-dev-rpc",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
-      "name": "vite-hot-client",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
       "name": "vite-plugin-checker",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
-      "name": "vite-plugin-inspect",
       "score": 1,
       "stacks": [
         "nuxt-ts"
@@ -22397,13 +22108,6 @@
       "score": 1,
       "stacks": [
         "vite-solid-ts"
-      ]
-    },
-    {
-      "name": "vite-plugin-vue-tracer",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
       ]
     },
     {
@@ -22589,13 +22293,6 @@
       ]
     },
     {
-      "name": "workerd",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
       "name": "xdg-basedir",
       "score": 1,
       "stacks": [
@@ -22631,6 +22328,13 @@
       ]
     },
     {
+      "name": "yauzl",
+      "score": 1,
+      "stacks": [
+        "cypress"
+      ]
+    },
+    {
       "name": "yoga-layout-prebuilt",
       "score": 1,
       "stacks": [
@@ -22649,6 +22353,27 @@
       "score": 1,
       "stacks": [
         "nuxt-ts"
+      ]
+    },
+    {
+      "name": "yuku-ast",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "yuku-codegen",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
+      ]
+    },
+    {
+      "name": "yuku-parser",
+      "score": 1,
+      "stacks": [
+        "prisma-app"
       ]
     },
     {
