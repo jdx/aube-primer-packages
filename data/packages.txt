@@ -1898,8 +1898,6 @@ jsonify
 eslint-config-react-app
 dezalgo
 array.prototype.toreversed
-@npmcli/fs
-common-path-prefix
 @typescript/typescript-aix-ppc64
 @typescript/typescript-android-arm64
 @typescript/typescript-darwin-arm64
@@ -1957,9 +1955,12 @@ lightningcss-win32-arm64-msvc
 lightningcss-win32-x64-msvc
 rolldown
 @rolldown/binding-wasm32-wasi
+async-function
+async-generator-function
 call-bind-apply-helpers
 call-bound
 dunder-proto
+generator-function
 get-proto
 math-intrinsics
 napi-windows-process-start-time
@@ -1995,6 +1996,5 @@ fast-string-truncated-width
 fast-string-width
 fast-wrap-ansi
 is-reference
-mimic-fn
 tinyexec
 verkit

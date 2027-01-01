@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:26:03.328Z",
+  "generated_at": "2027-01-01T13:24:28.944Z",
   "source": {
     "seeds_file": "data/seeds.json",
     "stack_count": 33,
@@ -2226,20 +2226,6 @@
       ]
     },
     {
-      "name": "supports-color",
-      "score": 8,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "nuxt-ts",
-        "parcel",
-        "remix",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "vite",
       "score": 8,
       "stacks": [
@@ -2360,6 +2346,32 @@
       ]
     },
     {
+      "name": "async-function",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "express-api",
+        "gatsby-react",
+        "nest-api",
+        "next-react-ts",
+        "remix",
+        "webpack-react"
+      ]
+    },
+    {
+      "name": "async-generator-function",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "express-api",
+        "gatsby-react",
+        "nest-api",
+        "next-react-ts",
+        "remix",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "call-bind-apply-helpers",
       "score": 7,
       "stacks": [
@@ -2383,19 +2395,6 @@
         "next-react-ts",
         "remix",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "chalk",
-      "score": 7,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "parcel",
-        "remix"
       ]
     },
     {
@@ -2542,6 +2541,19 @@
       ]
     },
     {
+      "name": "generator-function",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "express-api",
+        "gatsby-react",
+        "nest-api",
+        "next-react-ts",
+        "remix",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "get-intrinsic",
       "score": 7,
       "stacks": [
@@ -2602,19 +2614,6 @@
         "gatsby-react",
         "nest-api",
         "next-react-ts",
-        "remix",
-        "webpack-react"
-      ]
-    },
-    {
-      "name": "has-flag",
-      "score": 7,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "parcel",
         "remix",
         "webpack-react"
       ]
@@ -2945,6 +2944,19 @@
       ]
     },
     {
+      "name": "supports-color",
+      "score": 7,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "nuxt-ts",
+        "parcel",
+        "remix",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "tslib",
       "score": 7,
       "stacks": [
@@ -3041,6 +3053,18 @@
         "nuxt-ts",
         "prisma-app",
         "ts-eslint"
+      ]
+    },
+    {
+      "name": "chalk",
+      "score": 6,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "node-cli",
+        "parcel",
+        "remix"
       ]
     },
     {
@@ -3236,6 +3260,18 @@
       ]
     },
     {
+      "name": "has-flag",
+      "score": 6,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "parcel",
+        "remix",
+        "webpack-react"
+      ]
+    },
+    {
       "name": "http-errors",
       "score": 6,
       "stacks": [
@@ -3341,18 +3377,6 @@
         "nuxt-ts",
         "remix",
         "webpack-react"
-      ]
-    },
-    {
-      "name": "onetime",
-      "score": 6,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "node-cli",
-        "remix"
       ]
     },
     {
@@ -3823,28 +3847,6 @@
       ]
     },
     {
-      "name": "aria-query",
-      "score": 5,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "next-react-ts",
-        "sveltekit-ts",
-        "vite-svelte-ts"
-      ]
-    },
-    {
-      "name": "axobject-query",
-      "score": 5,
-      "stacks": [
-        "astro-react",
-        "gatsby-react",
-        "next-react-ts",
-        "sveltekit-ts",
-        "vite-svelte-ts"
-      ]
-    },
-    {
       "name": "base64-js",
       "score": 5,
       "stacks": [
@@ -3930,17 +3932,6 @@
         "gatsby-react",
         "jest-ts",
         "monorepo-tooling"
-      ]
-    },
-    {
-      "name": "cli-cursor",
-      "score": 5,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "monorepo-tooling",
-        "node-cli",
-        "remix"
       ]
     },
     {
@@ -4230,17 +4221,6 @@
       ]
     },
     {
-      "name": "mimic-fn",
-      "score": 5,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "jest-ts",
-        "monorepo-tooling",
-        "remix"
-      ]
-    },
-    {
       "name": "minipass",
       "score": 5,
       "stacks": [
@@ -4271,6 +4251,17 @@
         "mui-app",
         "nest-api",
         "next-react-ts"
+      ]
+    },
+    {
+      "name": "onetime",
+      "score": 5,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "node-cli",
+        "remix"
       ]
     },
     {
@@ -4348,17 +4339,6 @@
         "next-react-ts",
         "nuxt-ts",
         "rollup-ts"
-      ]
-    },
-    {
-      "name": "restore-cursor",
-      "score": 5,
-      "stacks": [
-        "cypress",
-        "gatsby-react",
-        "monorepo-tooling",
-        "node-cli",
-        "remix"
       ]
     },
     {
@@ -4726,6 +4706,16 @@
       ]
     },
     {
+      "name": "cli-cursor",
+      "score": 4,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "node-cli",
+        "remix"
+      ]
+    },
+    {
       "name": "clone",
       "score": 4,
       "stacks": [
@@ -4803,6 +4793,26 @@
         "jest-ts",
         "monorepo-tooling",
         "mui-app"
+      ]
+    },
+    {
+      "name": "esquery",
+      "score": 4,
+      "stacks": [
+        "gatsby-react",
+        "monorepo-tooling",
+        "next-react-ts",
+        "ts-eslint"
+      ]
+    },
+    {
+      "name": "estraverse",
+      "score": 4,
+      "stacks": [
+        "gatsby-react",
+        "monorepo-tooling",
+        "next-react-ts",
+        "ts-eslint"
       ]
     },
     {
@@ -4886,16 +4896,6 @@
       ]
     },
     {
-      "name": "is-inside-container",
-      "score": 4,
-      "stacks": [
-        "gatsby-react",
-        "nuxt-ts",
-        "prisma-app",
-        "webpack-react"
-      ]
-    },
-    {
       "name": "is-promise",
       "score": 4,
       "stacks": [
@@ -4966,16 +4966,6 @@
       ]
     },
     {
-      "name": "log-symbols",
-      "score": 4,
-      "stacks": [
-        "cypress",
-        "monorepo-tooling",
-        "node-cli",
-        "remix"
-      ]
-    },
-    {
       "name": "magicast",
       "score": 4,
       "stacks": [
@@ -4993,6 +4983,16 @@
         "next-react-ts",
         "nuxt-ts",
         "webpack-react"
+      ]
+    },
+    {
+      "name": "mimic-fn",
+      "score": 4,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "jest-ts",
+        "remix"
       ]
     },
     {
@@ -5123,6 +5123,16 @@
         "drizzle-postgres",
         "next-react-ts",
         "prisma-app"
+      ]
+    },
+    {
+      "name": "restore-cursor",
+      "score": 4,
+      "stacks": [
+        "cypress",
+        "gatsby-react",
+        "node-cli",
+        "remix"
       ]
     },
     {
@@ -5807,6 +5817,15 @@
       ]
     },
     {
+      "name": "aria-query",
+      "score": 3,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "next-react-ts"
+      ]
+    },
+    {
       "name": "autoprefixer",
       "score": 3,
       "stacks": [
@@ -5822,6 +5841,15 @@
         "gatsby-react",
         "next-react-ts",
         "remix"
+      ]
+    },
+    {
+      "name": "axobject-query",
+      "score": 3,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "next-react-ts"
       ]
     },
     {
@@ -6221,30 +6249,12 @@
       ]
     },
     {
-      "name": "esquery",
-      "score": 3,
-      "stacks": [
-        "gatsby-react",
-        "next-react-ts",
-        "ts-eslint"
-      ]
-    },
-    {
       "name": "esrap",
       "score": 3,
       "stacks": [
         "astro-react",
         "sveltekit-ts",
         "vite-svelte-ts"
-      ]
-    },
-    {
-      "name": "estraverse",
-      "score": 3,
-      "stacks": [
-        "gatsby-react",
-        "next-react-ts",
-        "ts-eslint"
       ]
     },
     {
@@ -6383,15 +6393,6 @@
       ]
     },
     {
-      "name": "generator-function",
-      "score": 3,
-      "stacks": [
-        "gatsby-react",
-        "next-react-ts",
-        "remix"
-      ]
-    },
-    {
       "name": "globals",
       "score": 3,
       "stacks": [
@@ -6491,12 +6492,12 @@
       ]
     },
     {
-      "name": "is-interactive",
+      "name": "is-inside-container",
       "score": 3,
       "stacks": [
-        "monorepo-tooling",
-        "node-cli",
-        "remix"
+        "nuxt-ts",
+        "prisma-app",
+        "webpack-react"
       ]
     },
     {
@@ -6568,6 +6569,15 @@
       "stacks": [
         "gatsby-react",
         "nuxt-ts",
+        "remix"
+      ]
+    },
+    {
+      "name": "log-symbols",
+      "score": 3,
+      "stacks": [
+        "cypress",
+        "node-cli",
         "remix"
       ]
     },
@@ -6677,15 +6687,6 @@
         "gatsby-react",
         "next-react-ts",
         "ts-eslint"
-      ]
-    },
-    {
-      "name": "ora",
-      "score": 3,
-      "stacks": [
-        "monorepo-tooling",
-        "node-cli",
-        "remix"
       ]
     },
     {
@@ -6830,15 +6831,6 @@
         "gatsby-react",
         "next-react-ts",
         "ts-eslint"
-      ]
-    },
-    {
-      "name": "quansync",
-      "score": 3,
-      "stacks": [
-        "nuxt-ts",
-        "prisma-app",
-        "remix"
       ]
     },
     {
@@ -7037,6 +7029,15 @@
         "gatsby-react",
         "nuxt-ts",
         "prisma-app"
+      ]
+    },
+    {
+      "name": "tinyclip",
+      "score": 3,
+      "stacks": [
+        "astro-react",
+        "gatsby-react",
+        "nuxt-ts"
       ]
     },
     {
@@ -9547,14 +9548,6 @@
       ]
     },
     {
-      "name": "async-function",
-      "score": 2,
-      "stacks": [
-        "gatsby-react",
-        "next-react-ts"
-      ]
-    },
-    {
       "name": "async-sema",
       "score": 2,
       "stacks": [
@@ -10091,22 +10084,6 @@
       ]
     },
     {
-      "name": "fast-decode-uri-component",
-      "score": 2,
-      "stacks": [
-        "fastify-api",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "fast-querystring",
-      "score": 2,
-      "stacks": [
-        "fastify-api",
-        "prisma-app"
-      ]
-    },
-    {
       "name": "fb-watchman",
       "score": 2,
       "stacks": [
@@ -10127,14 +10104,6 @@
       "score": 2,
       "stacks": [
         "nuxt-ts",
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "find-my-way",
-      "score": 2,
-      "stacks": [
-        "fastify-api",
         "prisma-app"
       ]
     },
@@ -10483,6 +10452,14 @@
       ]
     },
     {
+      "name": "is-interactive",
+      "score": 2,
+      "stacks": [
+        "node-cli",
+        "remix"
+      ]
+    },
+    {
       "name": "is-map",
       "score": 2,
       "stacks": [
@@ -10704,14 +10681,6 @@
       "stacks": [
         "gatsby-react",
         "parcel"
-      ]
-    },
-    {
-      "name": "local-pkg",
-      "score": 2,
-      "stacks": [
-        "nuxt-ts",
-        "remix"
       ]
     },
     {
@@ -11083,6 +11052,14 @@
       ]
     },
     {
+      "name": "ora",
+      "score": 2,
+      "stacks": [
+        "node-cli",
+        "remix"
+      ]
+    },
+    {
       "name": "ordered-binary",
       "score": 2,
       "stacks": [
@@ -11259,6 +11236,14 @@
       ]
     },
     {
+      "name": "quansync",
+      "score": 2,
+      "stacks": [
+        "prisma-app",
+        "remix"
+      ]
+    },
+    {
       "name": "radix3",
       "score": 2,
       "stacks": [
@@ -11395,14 +11380,6 @@
       ]
     },
     {
-      "name": "ret",
-      "score": 2,
-      "stacks": [
-        "fastify-api",
-        "prisma-app"
-      ]
-    },
-    {
       "name": "rfdc",
       "score": 2,
       "stacks": [
@@ -11432,14 +11409,6 @@
       "stacks": [
         "gatsby-react",
         "next-react-ts"
-      ]
-    },
-    {
-      "name": "safe-regex2",
-      "score": 2,
-      "stacks": [
-        "fastify-api",
-        "prisma-app"
       ]
     },
     {
@@ -11747,11 +11716,11 @@
       ]
     },
     {
-      "name": "tinyclip",
+      "name": "tiny-invariant",
       "score": 2,
       "stacks": [
-        "astro-react",
-        "nuxt-ts"
+        "gatsby-react",
+        "prisma-app"
       ]
     },
     {
@@ -11848,14 +11817,6 @@
       "stacks": [
         "jest-ts",
         "monorepo-tooling"
-      ]
-    },
-    {
-      "name": "uint8array-extras",
-      "score": 2,
-      "stacks": [
-        "nest-api",
-        "nuxt-ts"
       ]
     },
     {
@@ -13039,13 +13000,6 @@
       ]
     },
     {
-      "name": "@dual-bundle/import-meta-resolve",
-      "score": 1,
-      "stacks": [
-        "ts-eslint"
-      ]
-    },
-    {
       "name": "@dxup/nuxt",
       "score": 1,
       "stacks": [
@@ -13088,7 +13042,7 @@
       ]
     },
     {
-      "name": "@electric-sql/pglite-socket",
+      "name": "@electric-sql/pglite-pgvector",
       "score": 1,
       "stacks": [
         "prisma-app"
@@ -14789,21 +14743,7 @@
       ]
     },
     {
-      "name": "@prisma/debug",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
       "name": "@prisma/dev",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@prisma/get-platform",
       "score": 1,
       "stacks": [
         "prisma-app"
@@ -14846,13 +14786,6 @@
     },
     {
       "name": "@prisma/orm-toolchain",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
-      ]
-    },
-    {
-      "name": "@prisma/query-plan-executor",
       "score": 1,
       "stacks": [
         "prisma-app"
@@ -16175,13 +16108,6 @@
       ]
     },
     {
-      "name": "@vue-macros/common",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
       "name": "@vue/babel-helper-vue-transform-on",
       "score": 1,
       "stacks": [
@@ -16637,24 +16563,10 @@
       ]
     },
     {
-      "name": "ast-kit",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
-      ]
-    },
-    {
       "name": "ast-v8-to-istanbul",
       "score": 1,
       "stacks": [
         "vitest-ts"
-      ]
-    },
-    {
-      "name": "ast-walker-scope",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
       ]
     },
     {
@@ -17124,13 +17036,6 @@
       "score": 1,
       "stacks": [
         "prisma-app"
-      ]
-    },
-    {
-      "name": "clipboardy",
-      "score": 1,
-      "stacks": [
-        "gatsby-react"
       ]
     },
     {
@@ -17995,6 +17900,13 @@
       ]
     },
     {
+      "name": "fast-decode-uri-component",
+      "score": 1,
+      "stacks": [
+        "fastify-api"
+      ]
+    },
+    {
       "name": "fast-diff",
       "score": 1,
       "stacks": [
@@ -18003,6 +17915,13 @@
     },
     {
       "name": "fast-json-stringify",
+      "score": 1,
+      "stacks": [
+        "fastify-api"
+      ]
+    },
+    {
+      "name": "fast-querystring",
       "score": 1,
       "stacks": [
         "fastify-api"
@@ -18104,6 +18023,13 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "find-my-way",
+      "score": 1,
+      "stacks": [
+        "fastify-api"
       ]
     },
     {
@@ -18653,13 +18579,6 @@
       ]
     },
     {
-      "name": "interpret",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
       "name": "invariant",
       "score": 1,
       "stacks": [
@@ -18864,13 +18783,6 @@
     },
     {
       "name": "is-windows",
-      "score": 1,
-      "stacks": [
-        "gatsby-react"
-      ]
-    },
-    {
-      "name": "is64bit",
       "score": 1,
       "stacks": [
         "gatsby-react"
@@ -19255,13 +19167,6 @@
       ]
     },
     {
-      "name": "linkfs",
-      "score": 1,
-      "stacks": [
-        "gatsby-react"
-      ]
-    },
-    {
       "name": "listhen",
       "score": 1,
       "stacks": [
@@ -19276,13 +19181,6 @@
       ]
     },
     {
-      "name": "load-esm",
-      "score": 1,
-      "stacks": [
-        "nest-api"
-      ]
-    },
-    {
       "name": "load-json-file",
       "score": 1,
       "stacks": [
@@ -19294,6 +19192,13 @@
       "score": 1,
       "stacks": [
         "gatsby-react"
+      ]
+    },
+    {
+      "name": "local-pkg",
+      "score": 1,
+      "stacks": [
+        "remix"
       ]
     },
     {
@@ -19427,13 +19332,6 @@
       "score": 1,
       "stacks": [
         "prisma-app"
-      ]
-    },
-    {
-      "name": "magic-string-ast",
-      "score": 1,
-      "stacks": [
-        "nuxt-ts"
       ]
     },
     {
@@ -20865,13 +20763,6 @@
       ]
     },
     {
-      "name": "rechoir",
-      "score": 1,
-      "stacks": [
-        "webpack-react"
-      ]
-    },
-    {
       "name": "recursive-readdir",
       "score": 1,
       "stacks": [
@@ -21047,6 +20938,13 @@
       ]
     },
     {
+      "name": "ret",
+      "score": 1,
+      "stacks": [
+        "fastify-api"
+      ]
+    },
+    {
       "name": "retext-smartypants",
       "score": 1,
       "stacks": [
@@ -21086,6 +20984,13 @@
       "score": 1,
       "stacks": [
         "nuxt-ts"
+      ]
+    },
+    {
+      "name": "safe-regex2",
+      "score": 1,
+      "stacks": [
+        "fastify-api"
       ]
     },
     {
@@ -21488,13 +21393,6 @@
       ]
     },
     {
-      "name": "system-architecture",
-      "score": 1,
-      "stacks": [
-        "gatsby-react"
-      ]
-    },
-    {
       "name": "systeminformation",
       "score": 1,
       "stacks": [
@@ -21618,13 +21516,6 @@
       "score": 1,
       "stacks": [
         "astro-react"
-      ]
-    },
-    {
-      "name": "tiny-invariant",
-      "score": 1,
-      "stacks": [
-        "prisma-app"
       ]
     },
     {
@@ -21846,6 +21737,13 @@
     },
     {
       "name": "uid",
+      "score": 1,
+      "stacks": [
+        "nest-api"
+      ]
+    },
+    {
+      "name": "uint8array-extras",
       "score": 1,
       "stacks": [
         "nest-api"
@@ -22175,13 +22073,6 @@
     },
     {
       "name": "vscode-html-languageservice",
-      "score": 1,
-      "stacks": [
-        "astro-react"
-      ]
-    },
-    {
-      "name": "vscode-json-languageservice",
       "score": 1,
       "stacks": [
         "astro-react"
